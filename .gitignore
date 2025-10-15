@@ -1,28 +1,16 @@
 ```
 # Compiled and build artifacts
 *.class
-*.o
-*.obj
+*.jar
+*.war
+*.ear
+*.scala_bak
+*.sc_bak
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-node_modules/
-dist/
-build/
+lib_managed/
+project/
 target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -30,7 +18,15 @@ target/
 *.swp
 *.swo
 
-# System files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# System
 .DS_Store
 Thumbs.db
 
@@ -39,12 +35,13 @@ coverage/
 htmlcov/
 .coverage
 
-# Python specific
-*.pyc
+# Python (if mixed project)
 __pycache__/
-.mypy_cache/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
 .pytest_cache/
-
-# Java specific
-*.class
+.mypy_cache/
 ```
