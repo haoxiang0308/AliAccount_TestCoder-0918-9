@@ -1,1 +1,1 @@
-(service-config-random-789456.yaml is a config file, so it should not be ignored)
+Nothing should be ignored in this case, as the only change is adding a markdown file (.md), which is a source/config file and not a build artifact, dependency, or temporary file.
