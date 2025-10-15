@@ -1,100 +1,31 @@
 ```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
 # Dependencies
-node_modules/
+deps/
 
-# Test files
-*.test.js
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor
+# Editors
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Build outputs
-dist/
-build/
-target/
-coverage/
-htmlcov/
-.nyc_output/
-.jest/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-.nyc_output/
-.coverage
-.coverage.*
-.istanbul.yml
-.nyc_output/
-.jest/
-
-# Compiled JavaScript
-*.js.map
-*.mjs.map
-
-# Temporary files
-*.tmp
-*.temp
-*.log
 *.swp
 *.swo
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.AppleDouble
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
 ```
