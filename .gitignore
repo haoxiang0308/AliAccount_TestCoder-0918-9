@@ -1,1 +1,4 @@
-(service-config-random-789456.yaml is a config file, so it should not be ignored)
+```
+# Configuration files
+*.hcl
+```
