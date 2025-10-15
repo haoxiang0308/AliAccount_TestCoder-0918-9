@@ -1,19 +1,19 @@
 ```
-# Temporary files
-*.tmp
-*.mk
-
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
 
-# Logs
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -24,37 +24,33 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
+# Python specific
 *.pyc
+__pycache__/
 *.pyo
-.Python
 *.pyd
-*.py~
+.Python
+*.so
 
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-venv.bak/
-
-# Build directories
-build/
+# Distribution / packaging
+.Python
+*.so
+.Python
+*.pyc
+__pycache__/
+*$py.class
+*$py.o
+*$py.d
+*.egg-info/
+.egg-info/
 dist/
+build/
+*.egg
+*.tar.gz
+*.whl
 ```
