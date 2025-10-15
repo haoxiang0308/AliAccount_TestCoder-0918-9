@@ -1,33 +1,31 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# TypeScript build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
+
+# Dependencies
+node_modules/
 
 # Editors
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+
+# Build directories
 dist/
 build/
-target/
-.gradle/
-.julia/
-.zig/
+out/
 ```
