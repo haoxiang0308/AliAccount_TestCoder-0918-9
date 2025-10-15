@@ -1,7 +1,7 @@
 ```
-# PHP compiled files
-*.phpc
-*.php~
+# PowerShell and shell script artifacts
+*.ps1~
+*.sh~
 
 # Logs and temp files
 *.log
@@ -11,13 +11,9 @@
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
