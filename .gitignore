@@ -1,36 +1,24 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# VBA specific ignores
+*.obj
+*.tlb
+*.frx
+*.vbw
+*.vba~
+*.~vba
 
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+*.env.*
 ```
