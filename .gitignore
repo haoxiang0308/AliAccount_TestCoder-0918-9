@@ -1,60 +1,41 @@
 ```
-# Compiled and build artifacts
-*.ex
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
 *.o
 *.obj
-*.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Dune build directory
+_build/
+_dune/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# OPAM local switch
+.opam/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Merlin configuration
+.merlin
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+# Environment files
+.env
+.env.local
+*.env.*
 ```
