@@ -1,24 +1,3 @@
 ```
-# VBA specific ignores
-*.obj
-*.tlb
-*.frx
-*.vbw
-*.vba~
-*.~vba
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# System files
-.DS_Store
-Thumbs.db
+*.toml
 ```
