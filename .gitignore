@@ -15,16 +15,16 @@ venv/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-.coverage
+# Coverage reports
 coverage/
 htmlcov/
+.coverage
 
 # Python specific
 *.pyc
@@ -33,4 +33,12 @@ htmlcov/
 .Python
 *.so
 *.egg-info/
+.eggs/
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.tar.gz
+*.whl
 ```
