@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is `filterStrings.kt`, which is a Kotlin source file and should not be ignored.
+Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script file, which is source code that should be tracked in version control. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
