@@ -1,44 +1,32 @@
-```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex
-*.nav
-*.snm
-*.vrb
-*.run.xml
-*.bcf
-*.xml
-*.synctex(busy)
+```yaml
+# YAML files that might be generated or temporary
+*.yml.swp
+*.yaml.swp
 
 # Temporary files
 *.tmp
-*.temp
-*.bak
-*.backup
+*.swp
 
-# Editor/IDE files
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
 .vscode/
 .idea/
-*.swp
 *.swo
+*.swn
+
+# Backup files
+*~
+*.bak
+*.backup
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
 ```
