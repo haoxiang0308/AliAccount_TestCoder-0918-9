@@ -1,24 +1,13 @@
 ```
-# Temporary files
-*.tmp
-*.mk
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Logs
+# Jenkins artifacts
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -28,33 +17,6 @@
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.pyd
-*.py~
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-venv.bak/
-
-# Build directories
-build/
-dist/
+# Logs
+*.log
 ```
