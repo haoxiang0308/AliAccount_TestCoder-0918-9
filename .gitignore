@@ -1,44 +1,23 @@
 ```
-# LaTeX auxiliary files
-*.aux
+# PHP compiled files
+*.phpc
+*.php~
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex
-*.nav
-*.snm
-*.vrb
-*.run.xml
-*.bcf
-*.xml
-*.synctex(busy)
-
-# Temporary files
 *.tmp
-*.temp
-*.bak
-*.backup
+*.swp
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
 ```
