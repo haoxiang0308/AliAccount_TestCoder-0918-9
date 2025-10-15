@@ -1,44 +1,38 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
+```r
+# R build artifacts
+*.Rproj.user/
+.Rproj.user/
+.Rhistory
+.RData
+*.RData
+*.rdb
+*.rdx
 *.so
-*.egg-info/
-dist/
-build/
-*.egg
+*.dll
 
-# System files
-.DS_Store
-Thumbs.db
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# R packages and dependencies
+.packrat/
+renv/
+library/
+R/.libPaths/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.Rprofile
 ```
