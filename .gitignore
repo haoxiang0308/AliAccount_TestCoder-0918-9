@@ -1,3 +1,49 @@
-(my_page.html is a source file, no build artifacts, dependencies, or temp files in the change list)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-(empty — output nothing)
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pipenv/
+.Python
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.pyc
+*~
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage.xml
+
+# Python specific
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+__pycache__/
+*.so
+.coverage
+.pytest_cache/
+.mypy_cache/
+```
