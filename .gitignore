@@ -1,22 +1,44 @@
 ```
-# Compiled and build artifacts
-*.class
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.xml
+*.synctex(busy)
 
-# Dependencies
-*.jar
-target/
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-
-# Logs and temp files
-*.log
-*.tmp
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
