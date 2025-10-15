@@ -1,24 +1,18 @@
 ```
-# Temporary files
-tmp.*.groovy
-*.tmp
-*.temp
+# Prolog related compiled files
+*.pl~
 
-# Logs
+# Logs and temp files
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
 ```
