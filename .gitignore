@@ -1,1 +1,33 @@
-(image_data_41e9nxob88.py and image_processor.py are source code files, and there are no build artifacts, dependencies, or temporary files in the changes, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Editors
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.zig/
+```
