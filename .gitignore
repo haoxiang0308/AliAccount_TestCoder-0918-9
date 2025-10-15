@@ -1,35 +1,16 @@
 ```
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*.o
-*.obj
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 
-# Dune build directory
-_build/
-_dune/
-
-# OPAM local switch
-.opam/
-
-# Merlin configuration
-.merlin
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Temporary and backup files
+*.tmp
+*.backup
+*.bak
 
 # Logs
 *.log
@@ -37,5 +18,15 @@ Thumbs.db
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
 ```
