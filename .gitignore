@@ -1,19 +1,5 @@
-```
-# PowerShell and shell script artifacts
-*.ps1~
-*.sh~
+(button-style-8472.css is a source file, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```css
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
