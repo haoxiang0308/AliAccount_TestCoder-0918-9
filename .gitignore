@@ -1,24 +1,7 @@
 ```
-# Temporary files
-tmp.*.groovy
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array
 ```
