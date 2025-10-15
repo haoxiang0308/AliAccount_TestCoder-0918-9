@@ -1,43 +1,10 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-.node_modules/
-.venv/
-venv/
-__pycache__/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build artifacts
-build/
-target/
-out/
+# R and plotting artifacts
+*.r
+*.R
+*.pdf
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
