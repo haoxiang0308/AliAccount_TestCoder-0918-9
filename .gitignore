@@ -1,4 +1,39 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+*.out
+*.test
+*.prof
+*.zip
+*.tar.gz
 ```
