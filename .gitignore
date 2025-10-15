@@ -1,50 +1,39 @@
-```
-# Compiled and build artifacts
-*.class
+```haskell
+# Compiled Haskell files
 *.o
-*.obj
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
 
-# Dependencies
-venv/
-.venv/
-__pycache__/
-node_modules/
+# Cabal/GHC build artifacts
 dist/
-build/
-target/
-.gradle/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+
+# Stack build artifacts
+.stack-work/
+
+# HLS (Haskell Language Server) cache
+.hie/
+.hie-bios/
+
+# IDE files
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Java specific
-*.class
 ```
