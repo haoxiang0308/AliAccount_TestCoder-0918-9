@@ -1,4 +1,3 @@
 ```
-# No build artifacts, dependencies, or temporary files detected
-# Only markdown files added, no ignores needed
+*.dart
 ```
