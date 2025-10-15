@@ -1,1 +1,22 @@
-Nothing should be ignored in this case, as the added file is a source code file (.java) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.class
+
+# Dependencies
+*.jar
+target/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+```
