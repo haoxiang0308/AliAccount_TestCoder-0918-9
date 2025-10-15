@@ -1,24 +1,25 @@
 ```
-# Temporary files
-tmp.*.groovy
+# R-specific compiled files
+*.Rproj.user/
+*.Rhistory
+*.RData
+*.rds
+*.rda
+
+# Dependencies and build artifacts
+lib/
+library/
+dist/
+build/
+target/
+
+# Environment and temp files
+.Rprofile
+.Renviron
 *.tmp
 *.temp
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+.Rproj
+.Rproj.user/
 ```
