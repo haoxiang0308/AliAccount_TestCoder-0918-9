@@ -1,0 +1,10 @@
+```
+# Generated from file changes
+*.thrift~
+*.thrift.bak
+
+# Common build artifacts for Thrift projects
+gen-*/
+gen_*/
+*.generated.*
+```
