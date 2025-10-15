@@ -1,46 +1,27 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.vcd
+*.bin
+*.out
+*.obj
+*.o
 
 # Dependencies
-.venv/
-venv/
+.verilog/
+.vivado/
+.ise/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-MANIFEST
-
-# Python
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
 ```
