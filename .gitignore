@@ -1,1 +1,25 @@
-(service-config-random-789456.yaml is a config file, so it should not be ignored)
+```
+# Temporary and script files
+*.sh
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
