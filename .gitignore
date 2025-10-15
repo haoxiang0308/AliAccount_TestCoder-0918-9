@@ -1,32 +1,44 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Temporary and backup files
-*.tmp
-*.backup
-*.bak
+# Virtual environments
+.venv/
+venv/
+env/
 
 # Logs
 *.log
 
+# Temporary files
+*.tmp
+*.swp
+
 # Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE files
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS files
-.DS_Store
-Thumbs.db
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+*.egg-info/
 ```
