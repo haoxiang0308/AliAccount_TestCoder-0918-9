@@ -1,4 +1,7 @@
 ```
-# GraphQL schema files
-schema.graphql
+# R-generated files
+Rplots.pdf
+
+# Temporary files
+*.r
 ```
