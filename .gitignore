@@ -1,32 +1,56 @@
-```
+```php
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
 # Compiled and build artifacts
 *.o
 *.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
 vendor/
+node_modules/
+composer.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
+# OS specific
 .DS_Store
 Thumbs.db
+
+# Cache directories
+.cache/
+__pycache__/
+*.pyc
+
+# Build and distribution
+build/
+dist/
+target/
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
