@@ -1,33 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(my_page.html is a source file, no build artifacts, dependencies, or temp files in the change list)
 
-# Editors
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-.julia/
-.zig/
-```
+(empty — output nothing)
