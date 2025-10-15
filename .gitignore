@@ -1,4 +1,42 @@
 ```
-# GraphQL schema files
-schema.graphql
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.lib
+*.jl.a
+*.jl.dylib
+*.jl.jar
+*.jl.class
+*.jl.pyc
+*.jl.pyo
+
+# General Julia build artifacts
+.julia/
+__pycache__/
+*.snoop
+*.snoop.*
+
+# Julia package environment
+Project.toml
+Manifest.toml
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
