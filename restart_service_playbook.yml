@@ -1,0 +1,11 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name }}"
+        state: restarted
+      vars:
+        service_name: apache2  # Example service name, can be changed
