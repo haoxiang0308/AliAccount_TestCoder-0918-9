@@ -1,7 +1,17 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+# Compiled and build artifacts
+*.pp
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
