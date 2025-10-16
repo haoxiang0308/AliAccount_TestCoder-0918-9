@@ -1,34 +1,30 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
 
-# Compiled Python files
-*.pyc
-__pycache__/
+# Dependencies
+julia-*/
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 ```
