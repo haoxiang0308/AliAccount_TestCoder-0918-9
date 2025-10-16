@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added files (`disk_check_afc65ad14cdc.sh` and `disk_usage_check.sh`) are shell script source files that should be tracked in version control.
+```
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.dsr
+
+# Generated/Temporary VBA files
+macro_*.vba
+```
