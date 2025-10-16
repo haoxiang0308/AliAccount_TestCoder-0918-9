@@ -1,12 +1,11 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Configuration files
+*.toml
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Logs
 *.log
@@ -14,31 +13,33 @@ __pycache__/
 # Temporary files
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.swo
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
 
 # Build artifacts
 dist/
 build/
 target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Editors
+.vscode/
+.idea/
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# System files
+# System
 .DS_Store
 Thumbs.db
 ```
