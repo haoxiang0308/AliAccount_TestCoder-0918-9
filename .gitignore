@@ -1,20 +1,4 @@
-```bash
-# Script backup files
-*.sh.bak
-*.sh~
-backup_*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+```
+# Kubernetes config
+k8s_service_config_random.yaml
 ```
