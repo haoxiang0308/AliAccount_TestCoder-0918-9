@@ -1,49 +1,42 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# VBA/Office files
+*.bas
+*.vba
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.accdb
+*.mdb
+*.vsdx
+*.vsd
 
-# Dependencies
-.venv/
-venv/
-pip-log.txt
-pipenv/
-.Python
+# Backup files
+*.bak
+*.~*
+*~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-*.swo
+*.temp
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.pyc
-*~
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-.coverage
-htmlcov/
-coverage.xml
-
-# Python specific
-.pytest_cache/
-.mypy_cache/
-*.pyc
-*.pyo
-*.pyd
-.Python
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.so
-.coverage
-.pytest_cache/
-.mypy_cache/
+*.egg-info/
+.Python
 ```
