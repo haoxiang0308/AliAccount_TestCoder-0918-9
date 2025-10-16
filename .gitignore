@@ -1,30 +1,37 @@
-```yaml
-# YAML files that might be generated or temporary
-*.yml.swp
-*.yaml.swp
+```
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Temporary files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor files
+# Editors
 .vscode/
 .idea/
-*.swo
-*.swn
-
-# Backup files
-*~
-*.bak
-*.backup
 
 # System files
 .DS_Store
