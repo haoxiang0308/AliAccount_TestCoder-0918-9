@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-find_max
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Results/outputs
-result_*.txt
-```
+(recipe_040af538b5595f2a.rb is a source code file, not a build artifact or temporary file, so no .gitignore rules are needed)
