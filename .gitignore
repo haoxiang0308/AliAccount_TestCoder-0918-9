@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The only added file is `filterStrings.kt`, which is a Kotlin source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.test
+*.prof
+```
