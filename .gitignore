@@ -1,15 +1,11 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.bin
-*.out
-*.obj
 *.o
+*.obj
+*.out
 
 # Dependencies
-.verilog/
-.vivado/
-.ise/
+vendor/
 
 # Logs and temp files
 *.log
@@ -20,8 +16,18 @@
 .vscode/
 .idea/
 
-# Simulation and synthesis outputs
-sim/
-syn/
-work/
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
