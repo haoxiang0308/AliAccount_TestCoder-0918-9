@@ -1,43 +1,12 @@
 ```
-# Build system
-Makefile_cpp_project_12345
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
+**/build/
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
-build/
-dist/
-target/
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+.jenkins/
 ```
