@@ -1,39 +1,60 @@
-```haskell
-# Compiled Haskell files
-*.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
+```
+# Zig build artifacts and dependencies
+zig-*/
+**/zig-*/
+*.tar.xz
 
-# Cabal/GHC build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-
-# Stack build artifacts
-.stack-work/
-
-# HLS (Haskell Language Server) cache
-.hie/
-.hie-bios/
-
-# IDE files
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# OS generated files
+# Editor/IDE files
+.vscode/
+.idea/
+
+# OS-specific files
 .DS_Store
 Thumbs.db
+
+# Build/cache directories
+build/
+dist/
+target/
+.DS_Store
+
+# Python artifacts (if any Python files exist in the project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
 ```
