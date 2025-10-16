@@ -1,18 +1,4 @@
 ```
-# Prolog related compiled files
-*.pl~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.cr
 ```
