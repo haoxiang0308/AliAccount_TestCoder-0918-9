@@ -1,1 +1,21 @@
-(article_1760545094.tex is a source file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+```
+# OCaml compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmxa
+*.cmxs
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+
+# Build artifacts
+_build/
+_dbuild/
+*.native
+*.byte
+test_*
+```
