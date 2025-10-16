@@ -1,0 +1,23 @@
+---
+# Ansible playbook to restart a service
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
+      notify: Wait for service to be running
+
+    - name: Ensure the service is enabled
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        enabled: yes
+
+  handlers:
+    - name: Wait for service to be running
+      wait_for:
+        port: "{{ service_port | default(80) }}"
+        delay: 5
+        timeout: 30
