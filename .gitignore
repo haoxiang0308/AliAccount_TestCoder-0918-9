@@ -1,24 +1,4 @@
 ```
-# VBA specific ignores
-*.obj
-*.tlb
-*.frx
-*.vbw
-*.vba~
-*.~vba
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.cr
 ```
