@@ -1,4 +1,23 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Compiled files
+*.hs~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
