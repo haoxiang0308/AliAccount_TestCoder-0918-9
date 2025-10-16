@@ -1,4 +1,7 @@
 ```
-# Configuration files
-*.hcl
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
