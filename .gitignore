@@ -1,48 +1,142 @@
 ```
-# Compiled files
+# Compiled and build artifacts
 *.class
-*.pyc
+*.jar
+*.war
+*.ear
 *.o
 *.obj
-*.exe
-*.dll
 *.so
+*.dll
 *.a
+*.exe
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
 .gradle/
+build/
+target/
+lib/
+libs/
+out/
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
 
 # System files
 .DS_Store
 Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Build artifacts
+# Python specific (if Python project detected)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Node.js specific (if Node.js project detected)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
 dist/
 build/
+.nyc_output/
+coverage/
+*.lcov
+
+# Java specific (if Java project detected)
+*.class
+*.jar
+*.war
+*.ear
+*.war
+*.ear
+*.hprof
+.DS_Store
+!src/main/resources/static/**
+!src/main/resources/public/**
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Groovy specific
+*.class
+*.jar
+*.war
+*.ear
+*.classdata
+.groovy
+.classpath
+.project
+.settings/
+nbproject/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
