@@ -1,20 +1,17 @@
-```bash
-# Script backup files
-*.sh.bak
-*.sh~
-backup_*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+```
+# Assembly build artifacts
+*.o
+*.obj
+*.out
 
 # Editors
 .vscode/
 .idea/
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
