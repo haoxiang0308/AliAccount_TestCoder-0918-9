@@ -1,4 +1,12 @@
 ```
-# CI/CD
-.github/workflows/
+# Compiled files
+*.class
+
+# Scala specific
+*.scala.bak
+*.sc.bak
+
+# Backup files
+*.bak
+*~
 ```
