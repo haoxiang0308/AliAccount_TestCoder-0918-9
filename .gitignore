@@ -1,24 +1,31 @@
 ```
-# VBA specific ignores
+# Compiled and build artifacts
+*.o
 *.obj
-*.tlb
-*.frx
-*.vbw
-*.vba~
-*.~vba
+*.out
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Backup files
-*~
-*.bak
-*.backup
+# Environment
+.env
+.env.local
+*.env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# Go specific
+*.exe
+*.dll
+*.so
+*.a
 ```
