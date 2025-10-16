@@ -1,28 +1,32 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tf.json
-*.lock.hcl
+# F# script files (if these are temporary/intermediate files)
+*.fsx
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.temp
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Build artifacts (if applicable)
+bin/
+obj/
+out/
+target/
+
+# Dependencies (if applicable)
+node_modules/
+packages/
 ```
