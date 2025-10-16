@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-
-# Generated HTML files
-*.html
-!form.html
-```
+Nothing should be ignored based on the provided file changes. The added file `bflpgspogd.dart` is a source code file that should be tracked in version control.
