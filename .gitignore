@@ -1,54 +1,77 @@
-```rust
+```
 # Compiled and build artifacts
-*.rs.bk
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-target/
-Cargo.lock
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Environment
 .env
 .env.local
 *.env.*
 
+# Editors
+.vscode/
+.idea/
+
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Python (if mixed project)
-__pycache__/
-*.pyc
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# Python
+.Python
 *.pyo
 *.pyd
-venv/
-.venv/
-.mypy_cache/
+*.so
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+.cache/
 .pytest_cache/
+.mypy_cache/
+.hypothesis/
+.venv.bak/
+.venv-*/
+venv.bak/
+venv-*/
 
-# Node.js (if mixed project)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.o
+*.out
+*.dll
+*.so
+*.a
+*.obj
 
 # System files
 .DS_Store
