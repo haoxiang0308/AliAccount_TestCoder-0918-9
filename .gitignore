@@ -1,1 +1,5 @@
-Nothing should be ignored since the added file 'sKDZ35eD5qDD.ts' is a TypeScript source file, which is a source code file that should not be ignored. The change list contains only a source file and no build artifacts, dependencies, or temp files.
+(dot_product.f is a source file, so no .gitignore rules needed)
+
+```f90
+! Output: (empty — no build artifacts, dependencies, or temp files detected)
+```
