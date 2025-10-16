@@ -1,33 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build directories
-dist/
-build/
-target/
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.pdf
+*.png
 ```
