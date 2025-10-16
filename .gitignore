@@ -1,44 +1,8 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.cache
-*.bin
-*.obj
+# Kubernetes/Deployment files
+*.yaml
+*.yml
 
-# Dependencies
-.paket/
-packages/
-node_modules/
-venv/
-.venv/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.userprefs
-*.user
-
-# Build directories
-bin/
-obj/
-out/
-target/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Keep the specific deployment file that was added
+!nginx-deployment-1760597209.yaml
 ```
