@@ -1,7 +1,7 @@
 ```
 # Compiled and build artifacts
+*.asm
 *.o
 *.obj
 *.out
-sort_array
 ```
