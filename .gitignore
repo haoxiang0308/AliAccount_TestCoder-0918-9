@@ -1,27 +1,25 @@
 ```
-# Script files
-*.sh
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Temporary and generated files
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
