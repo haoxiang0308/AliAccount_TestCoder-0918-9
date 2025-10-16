@@ -1,45 +1,52 @@
-```
-# Compiled files
-*.pp
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+```julia
+# Julia-specific ignores
+*.jl.c
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.o
+*.jl.obj
 
 # Build artifacts
-dist/
 build/
-*.egg-info/
+dist/
+lib/
+deps/
 
-# Logs and temp files
-*.log
+# Package manager
+.julia/
+.julia_packages/
+
+# REPL history
+REPL_history.jl
+
+# Temporary files
 *.tmp
+*.temp
 *.swp
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage reports
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg
-*.egg-info/
+*.cov
+test/
 ```
