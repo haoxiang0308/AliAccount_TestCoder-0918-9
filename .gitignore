@@ -1,25 +1,8 @@
 ```
-# R-specific compiled files
-*.Rproj.user/
-*.Rhistory
-*.RData
-*.rds
-*.rda
-
-# Dependencies and build artifacts
-lib/
-library/
-dist/
-build/
-target/
-
-# Environment and temp files
-.Rprofile
-.Renviron
+# Temp files
 *.tmp
 *.temp
 
-# Editors
-.Rproj
-.Rproj.user/
+# Generated HTML files
+*.html
 ```
