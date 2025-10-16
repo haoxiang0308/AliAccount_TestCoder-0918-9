@@ -26,11 +26,6 @@ Cargo.lock
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # Rust-specific
 **/target/
 Cargo.lock
