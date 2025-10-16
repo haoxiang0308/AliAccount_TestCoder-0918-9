@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.r
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+tmp.*/
 ```
