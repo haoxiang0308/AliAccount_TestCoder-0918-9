@@ -1,4 +1,36 @@
 ```
-# Kubernetes config
-k8s_service_config_random.yaml
+# Compiled and build artifacts
+*.fs
+*.frag
+*.vert
+*.glsl
+
+# Dependencies
+node_modules/
+vendor/
+lib/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+out/
+target/
 ```
