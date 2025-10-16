@@ -1,16 +1,24 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Kubernetes/YAML specific ignores
+*.yaml.swp
+*.yml.swp
 
-# Executables
-find_max
-
-# Logs and temp files
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 *.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
 
-# Output files
-*.txt
+# Environment files
+.env
+.env.local
+*.env.*
 ```
