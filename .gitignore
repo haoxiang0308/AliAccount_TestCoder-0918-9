@@ -1,44 +1,39 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
-# Virtual environments
-.venv/
-venv/
-env/
+# Dependencies
+octave-workspace
+*.mat
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage reports
-.coverage
+# Coverage and testing
 coverage/
 htmlcov/
+.coverage
 
-# Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Build directories
-dist/
-build/
-*.egg-info/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
