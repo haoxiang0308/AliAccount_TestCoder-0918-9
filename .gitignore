@@ -1,1 +1,25 @@
-(service-config-random-789456.yaml is a config file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.eunit/
+_releases/
+ebin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
