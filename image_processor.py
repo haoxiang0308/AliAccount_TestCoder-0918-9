@@ -1,39 +1,59 @@
 import cv2
 import numpy as np
 import os
+import sys
+from datetime import datetime
+import random
+import string
 
-# Load an image from file.
-# For demonstration, we'll create a simple image if a specific file is not provided.
-# Replace 'path/to/your/image.jpg' with the path to your image file.
-image_path = 'path/to/your/image.jpg'
+def generate_random_filename():
+    """Generate a random filename with .py extension"""
+    random_string = ''.join(random.choices(string.ascii_lowercase + string.digits, k=10))
+    return f"{random_string}.py"
 
-# Check if the image file exists, if not, create a placeholder image
-if not os.path.exists(image_path):
-    print(f"Image file {image_path} not found. Creating a placeholder image.")
+def main():
+    # Generate a random filename for the script
+    random_script_name = generate_random_filename()
+    
+    # For this example, we'll use a sample image
+    # In a real scenario, you would load an actual image file
+    print("OpenCV Image Processing Script")
+    print(f"This script would be saved as: {random_script_name}")
+    
+    # Example: Create a simple image programmatically to demonstrate OpenCV functionality
+    # Create a blank image (black background)
     image = np.zeros((300, 300, 3), dtype=np.uint8)
-    # Draw a simple shape (a red rectangle) on the placeholder image
-    cv2.rectangle(image, (50, 50), (250, 250), (0, 0, 255), thickness=2)
-else:
-    image = cv2.imread(image_path)
+    
+    # Draw a simple shape (rectangle)
+    cv2.rectangle(image, (50, 50), (250, 250), (0, 255, 0), -1)  # Green rectangle
+    
+    # Check if we're in a headless environment before attempting to display
+    import os
+    if os.getenv('DISPLAY'):
+        cv2.imshow('Generated Image', image)
+        print("Displaying generated image. Press any key to continue...")
+        cv2.waitKey(0)
+        cv2.destroyAllWindows()
+    else:
+        print("Headless environment detected. Skipping image display...")
+        print("Image was created successfully in memory.")
+    
+    # Save the generated image (not the script) to a file
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    output_image_name = f"output_image_{timestamp}.jpg"
+    cv2.imwrite(output_image_name, image)
+    print(f"Image saved as: {output_image_name}")
+    
+    # Now, save this script with a random name
+    # Read the current script content
+    with open(__file__, 'r') as f:
+        script_content = f.read()
+    
+    # Write the script content to a new file with random name
+    with open(random_script_name, 'w') as f:
+        f.write(script_content)
+    
+    print(f"Script saved with random name: {random_script_name}")
 
-# Check if image was loaded successfully
-if image is None:
-    print("Error: Could not load image.")
-else:
-    # Skipping display in headless environment.
-    print("Skipping image display in headless environment.")
-
-    # Save the (potentially modified) image to a randomly named .py file.
-    # This is an unusual request, as .py files are source code, not image files.
-    # We will save the raw OpenCV array data as a string representation in the .py file.
-    import random
-    import string
-
-    random_filename = 'image_data_' + ''.join(random.choices(string.ascii_lowercase + string.digits, k=10)) + '.py'
-    print(f"Saving image data to {random_filename}")
-
-    with open(random_filename, 'w') as f:
-        f.write("# This file contains image data saved as a numpy array representation.\n")
-        f.write(f"image_array = {repr(image.tolist())}\n")
-
-    print(f"Saved image data to {random_filename}")
+if __name__ == "__main__":
+    main()
