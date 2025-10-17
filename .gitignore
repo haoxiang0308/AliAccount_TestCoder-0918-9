@@ -3,58 +3,32 @@
 *.class
 *.o
 *.obj
+*.out
 
 # Dependencies
-lib/
-libs/
 target/
+.libs/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python specific (if Python files detected)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-META-INF/
-
-# Build directories
-build/
-dist/
-out/
-
-# Package managers
-node_modules/
-vendor/
+# System files
+.DS_Store
+Thumbs.db
 ```
