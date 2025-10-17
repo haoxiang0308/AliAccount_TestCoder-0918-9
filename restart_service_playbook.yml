@@ -1,0 +1,18 @@
+---
+# Ansible playbook to restart a service
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      systemd:
+        name: "{{ service_name | default('apache2') }}"
+        state: restarted
+      notify: 
+        - verify_service_running
+
+  handlers:
+    - name: verify_service_running
+      systemd:
+        name: "{{ service_name | default('apache2') }}"
+        state: started
