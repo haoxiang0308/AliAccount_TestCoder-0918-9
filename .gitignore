@@ -1,38 +1,24 @@
-```r
-# R build artifacts
-*.Rproj.user/
-.Rproj.user/
-.Rhistory
-.RData
-*.RData
-*.rdb
-*.rdx
-*.so
-*.dll
+```
+# Compiled and build artifacts
+*.cr
 
-# Plots and generated images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.svg
+# Dependencies
+.libs/
+lib/
+ext/
+tmp/
+.DS_Store
 
-# R packages and dependencies
-.packrat/
-renv/
-library/
-R/.libPaths/
-
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
-.Rprofile
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
