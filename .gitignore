@@ -1,26 +1,44 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-ebin/
-_build/
+*.o
+*.obj
+*.mod
+*.smod
+*.out
 
 # Dependencies
-deps/
-_rebar/
-rebar3
+build/
+dist/
+*.so
+*.dll
+*.dylib
 
 # Logs and temp files
 *.log
-erl_crash.dump
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.eggs/
 
 # System
 .DS_Store
