@@ -1,1 +1,22 @@
-Nothing should be ignored based on the provided file changes. The added files (`filter_script.py` and `go0zclj7xq.py`) are source code files that should be tracked in version control.
+```
+# Process output files
+processes_*.txt
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.swp
+```
