@@ -1,61 +1,47 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# Compiled files
+*.pyc
+*.beam
+*.ez
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+deps/
+_build/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage reports
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Build directories
-build/
-dist/
-target/
-.gradle/
+# Temporary files
+*.tmp
+*.temp
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# System files
+.DS_Store
+Thumbs.db
+
+# Python specific
+__pycache__/
+*.py[co]
+*$py.class
+*.so
+
+# Elixir specific
+*.ez
+ebin/
 ```
