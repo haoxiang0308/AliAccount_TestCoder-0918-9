@@ -1,36 +1,4 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbp
-*.dsr
-
-# Python files
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
+# Build system
+Makefile
 ```

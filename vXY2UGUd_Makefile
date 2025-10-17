@@ -1,0 +1,15 @@
+# Простой Makefile для компиляции C-программы
+CC = gcc
+CFLAGS = -Wall -g
+
+# Замените 'myprogram' на имя вашей программы
+TARGET = myprogram
+SOURCE = myprogram.c
+
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+clean:
+	rm -f $(TARGET)
+
+.PHONY: clean
