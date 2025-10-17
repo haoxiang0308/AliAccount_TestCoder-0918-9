@@ -1,1 +1,31 @@
-Nothing should be ignored since only a source code file (.scala) was added without any build artifacts, dependencies, or temporary files.
+```
+# Dart/Flutter build artifacts
+.dart_tool/
+.build/
+dist/
+coverage/
+
+# Dependencies
+.pub/
+.packages
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
