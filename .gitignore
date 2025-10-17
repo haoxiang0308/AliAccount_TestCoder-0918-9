@@ -1,4 +1,8 @@
 ```
-# Backup scripts
-backup_*.sh
+# Temp files
+*.tmp
+*.ini
+
+# Logs
+*.log
 ```
