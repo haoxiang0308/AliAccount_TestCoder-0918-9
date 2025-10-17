@@ -1,25 +1,29 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# Temporary Dart files
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
 
-# Dependencies
-.eunit/
-_releases/
-ebin/
+# Build outputs
+build/
+.dart_tool/
+.packages
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
