@@ -1,1 +1,36 @@
-Nothing should be ignored since the added file 'sKDZ35eD5qDD.ts' is a TypeScript source file, which is a source code file that should not be ignored. The change list contains only a source file and no build artifacts, dependencies, or temp files.
+```python
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
+```
