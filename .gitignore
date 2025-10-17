@@ -1,30 +1,27 @@
 ```
 # Compiled and build artifacts
-*.ex
 *.o
 *.obj
-*.out
+*.mod
+*.smod
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+build/
+dist/
+*.egg-info/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
@@ -39,18 +36,24 @@ htmlcov/
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
 .Python
 *.so
-
-# Build directories
+*.egg
+*.egg-info/
 dist/
 build/
-*.egg-info/
+*.dist-info/
 
-# Testing
-.pytest_cache/
+# Environment
+.env
+.env.local
+.env.*
+
+# Cache directories
 .mypy_cache/
+.pytest_cache/
+.tox/
+.coverage*/
 
 # Compressed files
 *.zip
