@@ -1,11 +1,16 @@
-```
+```rust
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.venv/
-venv/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -15,18 +20,15 @@ venv/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Rust-specific
+**/target/
+Cargo.lock
 ```
