@@ -1,1 +1,76 @@
-(recipe_040af538b5595f2a.rb is a source code file, not a build artifact or temporary file, so no .gitignore rules are needed)
+```
+# Generated TypeScript/Node.js project ignores
+*.tsbuildinfo
+*.js.map
+*.d.ts
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+out/
+lib/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Python artifacts (if present)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
