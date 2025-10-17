@@ -1,21 +1,16 @@
 ```
-# OCaml compiled files
-*.cmi
-*.cmo
-*.cma
-*.cmxa
-*.cmxs
-*.o
-*.obj
+# PowerShell and shell script related
+UserInfo-*.ps1
+generate-random-user-script.ps1
+get-user-info.ps1
+create-random-userinfo-script.sh
 
-# Executables
-*.exe
-*.out
+# Temporary and backup files
+*.tmp
+*~
+*.bak
+*.swp
 
-# Build artifacts
-_build/
-_dbuild/
-*.native
-*.byte
-test_*
+# Logs
+*.log
 ```
