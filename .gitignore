@@ -2,12 +2,6 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
 
 # Logs and temp files
 *.log
@@ -23,12 +17,23 @@ venv/
 .vscode/
 .idea/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Dependencies
+node_modules/
+.venv/
+venv/
+pip-log.txt
+pipenv.lock
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# Random files
+random_name.txt
 ```
