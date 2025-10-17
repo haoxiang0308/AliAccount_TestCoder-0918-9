@@ -1,0 +1,21 @@
+# GraphQL Mutation for Creating a User
+
+mutation CreateUser($input: CreateUserInput!) {
+  createUser(input: $input) {
+    id
+    username
+    email
+    firstName
+    lastName
+    createdAt
+  }
+}
+
+# Input type definition (typically part of schema)
+input CreateUserInput {
+  username: String!
+  email: String!
+  firstName: String!
+  lastName: String!
+  password: String!
+}
