@@ -1,44 +1,7 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.cache
-*.bin
-*.obj
-
-# Dependencies
-.paket/
-packages/
-node_modules/
-venv/
-.venv/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
-*.userprefs
-*.user
-
-# Build directories
-bin/
-obj/
-out/
-target/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# JSON response files (likely generated)
+api_response_*.json
 ```
