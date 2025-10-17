@@ -1,38 +1,17 @@
 ```
-# Compiled and binary files
-*.ex
-*.pyc
-*.class
+# Compiled and build artifacts
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
 *.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Executables
+find_max
 
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temp files
 *.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
 *.log
 
 # Environment
@@ -40,10 +19,32 @@ Thumbs.db
 .env.local
 *.env.*
 
+# Editors
+.vscode/
+.idea/
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+julia-*/
+zig*/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
