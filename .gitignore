@@ -1,1 +1,5 @@
-Nothing should be ignored in this case, as the added file `user-profile_893742.ts` is a TypeScript source code file, which should be tracked in version control. The change list contains only a source file and no build artifacts, dependencies, or temp files.
+(focus-input-directive.vue is a source file, so no ignores needed)
+
+```vue
+
+```
