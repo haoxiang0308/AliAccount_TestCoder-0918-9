@@ -1,8 +1,12 @@
 ```
-# Generated from file changes
-# Protocol buffer files (if compiled)
-*.proto
+# Compiled and build artifacts
+*.pl~
 
-# If this is a compiled artifact, add specific ignore
-profile_service_*.proto
+# Logs and temp files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
