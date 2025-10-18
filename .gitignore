@@ -1,7 +1,19 @@
 ```
-# R-specific build artifacts and temp files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
+# Compiled and build artifacts
+*.css.map
+*.min.css
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
