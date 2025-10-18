@@ -1,13 +1,40 @@
 ```
-# Temporary files
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbs
+*.vbe
+*.wbk
+*.xlk
+*.xla
+*.xlam
+*.xlt
+*.xltm
+*.xlc
+*.xlm
+
+# Generated macro files
+macro_*.vba
+
+# Python files (if any Python artifacts appear)
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
 *.tmp
 *.temp
-
-# Generated HTML files
-*.html
+*.bak
+*.backup
 
 # Environment files
 .env
 .env.local
 .env.*
+venv/
+.venv/
 ```
