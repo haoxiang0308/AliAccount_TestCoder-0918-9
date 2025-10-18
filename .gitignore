@@ -1,3 +1,15 @@
 ```
-# SQL query files - assuming this is a source file, no need to ignore
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
