@@ -1,1 +1,25 @@
-Nothing should be ignored in this case, as the added files are source code files (.kt files) and there are no build artifacts, dependencies, or temporary files in the changes list.
+```
+# Compiled and build artifacts
+*.ex
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+julia-*/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
