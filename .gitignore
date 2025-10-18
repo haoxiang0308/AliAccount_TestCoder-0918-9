@@ -1,33 +1,21 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs.h
-*.hs-boot
+# Generated files
+*.js
+
+# Build artifacts
+dist/
+build/
+*.min.js
+*.bundle.js
 
 # Dependencies
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-.stack-work/
-.hie/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*~
-
-# Environment
-.env
-.env.local
-.env.*
 ```
