@@ -1,0 +1,22 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: restarted
+      notify: Check service status
+
+    - name: Wait for service to be running
+      wait_for:
+        port: "{{ service_port | default(80) }}"
+        delay: 5
+        timeout: 60
+
+  handlers:
+    - name: Check service status
+      systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: started
