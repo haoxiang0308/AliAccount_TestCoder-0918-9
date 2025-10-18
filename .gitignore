@@ -1,22 +1,15 @@
 ```
 # Compiled and build artifacts
-*.mex*
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
+*.out
 
-# Dependencies
-matlab/
-*.mat
-*.fig
+# Executables
+max_program
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Environment
 .env
@@ -28,6 +21,32 @@ matlab/
 .idea/
 *.swp
 *.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Java/Gradle
+target/
+.gradle/
+
+# Build directories
+build/
+dist/
 
 # System files
 .DS_Store
