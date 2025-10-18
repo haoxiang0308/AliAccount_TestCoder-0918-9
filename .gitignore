@@ -1,4 +1,4 @@
 ```
-# PowerShell script backups/temps
-*.ps1
+#Generated based on file changes
+*.ads
 ```
