@@ -1,11 +1,31 @@
 ```
 # Compiled and build artifacts
-*.go~
+*.vcd
+*.o
+*.obj
+*.bin
+*.out
 
-# Temp files
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# Simulation and synthesis tools
+sim/
+synth/
+*.vvp
+*.fst
+*.ghw
+work/
 ```
