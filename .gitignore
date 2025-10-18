@@ -1,4 +1,12 @@
 ```
-# API response files
-api_response_*.json
+# Compiled and build artifacts
+*.html
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
 ```
