@@ -1,13 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-
-# Generated HTML files
-*.html
-
-# Environment files
-.env
-.env.local
-.env.*
-```
+Nothing should be ignored based on the provided file changes. The added file '6Ubc9g8UIC.go' is a source code file (.go extension) which should not be ignored.
