@@ -1,1 +1,12 @@
-(lambda_srjtir1s.py)
+```
+# PowerShell and shell script artifacts
+*.ps1~
+*.sh~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
