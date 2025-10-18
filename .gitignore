@@ -1,12 +1,27 @@
 ```
-# Shell script artifacts
-*.sh.swp
-*.sh.swo
-
-# Temp files
+# Temporary/Generated PHP files
+*.php.bak
 *.tmp
-*.temp
-
-# Logs
 *.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts and dependencies
+node_modules/
+vendor/
+composer.lock
+*.phar
+
+# System files
+.DS_Store
+Thumbs.db
 ```
