@@ -1,11 +1,26 @@
-```
-# Compiled and build artifacts
-*.go~
+```bash
+# Temporary shell script files
+*.sh~
 
-# Temp files
+# Logs and temp files
 *.tmp
-*.swp
-
-# Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup and swap files
+*~
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
