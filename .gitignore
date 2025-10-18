@@ -1,1 +1,8 @@
-(empty)
+```
+# Generated from file changes
+# Protocol buffer files (if compiled)
+*.proto
+
+# If this is a compiled artifact, add specific ignore
+profile_service_*.proto
+```
