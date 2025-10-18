@@ -5,10 +5,7 @@
 *.out
 
 # Dependencies
-.Python
-*.so
-*.dylib
-*.dll
+vendor/
 
 # Logs and temp files
 *.log
@@ -23,15 +20,4 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build directories
-build/
-dist/
-target/
 ```
