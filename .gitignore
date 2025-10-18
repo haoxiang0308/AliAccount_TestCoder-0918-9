@@ -1,5 +1,4 @@
 ```
-# SQL query files - assuming this is a data/config file
-# No build artifacts, dependencies, or temp files detected
-# Source files should not be ignored
+# Compiled and build artifacts
+*.cr
 ```
