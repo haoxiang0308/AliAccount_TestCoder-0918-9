@@ -1,49 +1,5 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.pmb
-*.pmd
-*.pmx
-*.pmp
-*.pms
-*.pmz
-*.p6c
-*.p6l
-*.p6m
-*.nqp
-*.pir
-*.pod
-*.tir
-
-# Dependencies
-lib/
-blib/
-pm_to_blib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Perl-specific
-cover_db/
-*.out
-*.bak
-*.old
-*.orig
-*~
+# Temporary files
+*.mk
+tmp.*
 ```
