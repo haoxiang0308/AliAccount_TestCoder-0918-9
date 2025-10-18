@@ -1,4 +1,44 @@
 ```
-# Docker compose files
-docker-compose_*.yml
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.lib
+*.jl.a
+*.jl.dylib
+*.jl.bundle
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.a
+*.lib
+*.dylib
+*.bundle
+
+# Dependencies
+.julia/
+.julia_packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
 ```
