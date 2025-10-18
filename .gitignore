@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file 'c98ad1ac6aaf2329.md' is a markdown source file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+
+# Build artifacts
+_build/
+_dbuild/
+*.native
+*.byte
+
+# Dependencies
+.opam/
+.dune/
+esy.lock/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+```
