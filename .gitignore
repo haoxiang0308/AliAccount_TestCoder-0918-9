@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes, as they are all Python source files (.py) which are legitimate project files that should be tracked in version control.
+```xml
+# XML files that appear to be build artifacts or temporary files
+*.xml
+
+# If these are generated/config files, preserve them, but ignore temporary/pattern-based ones
+# Keep config_template.xml if it's a template, ignore generated ones
+!config_template.xml
+```
