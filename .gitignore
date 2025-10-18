@@ -2,30 +2,26 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.class
+*.pyc
+__pycache__/
+*.swp
+*.swo
+*.tmp
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
 .env
 .env.local
 *.env.*
+
+# Build directories
+dist/
+build/
+target/
+*.out
 
 # Editors
 .vscode/
@@ -34,6 +30,14 @@ target/
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -58,4 +62,13 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Gradle
+.gradle/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
 ```
