@@ -1,60 +1,13 @@
 ```
-# Ruby specific
-*.rbx
-*.rbc
-*.so
-*.o
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.a
-*.lib
-*.obj
-*.out
-*.exe
-*.bin
+# Zig installation
+zig-linux-x86_64-0.13.0/
 
-# Dependencies
-.bundle/
-vendor/bundle/
-vendor/ruby/
+# Compressed archives
+*.tar
+*.tar.xz
+*.gz
+*.zip
 
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-.Trashes
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.
-.envrc
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-\#*\#
-/.emacs.desktop
-/.emacs.desktop.lock
-```
-
-Wait, let me reconsider this. The added files are just two Ruby source files (`person.rb` and `person_0ab80617.rb`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
-
-```
-
+# Randomly generated files
+point_*.json
 ```
