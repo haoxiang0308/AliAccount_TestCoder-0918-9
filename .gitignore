@@ -1,49 +1,36 @@
 ```
-# Compiled and binary files
-*.ex
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# VBA and Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbs
+*.wsf
+*.xlsm
+*.xlsb
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Temporary files
+*.tmp
+*.temp
+~$*
 
-# Editors
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# OS files
 .DS_Store
 Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
