@@ -1,7 +1,8 @@
 ```
 # Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+*.js
+*.min.js
+*.bundle.js
+dist/
+build/
 ```
