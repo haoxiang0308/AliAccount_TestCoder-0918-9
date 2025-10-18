@@ -1,18 +1,18 @@
 ```
-# SQL dump files
-*.sql
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
 # Temporary files
 *.tmp
 *.temp
+
+# Random files
+.random_filename
+
+# Environment files
+*.env
+*.env.local
+*.env.*
+
+# Logs
+*.log
 
 # Editor/IDE files
 .vscode/
@@ -20,32 +20,37 @@
 *.swp
 *.swo
 
-# Dependencies
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependency directories
 node_modules/
-venv/
-.venv/
 __pycache__/
-*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
 .gradle/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Compressed files
 *.zip
