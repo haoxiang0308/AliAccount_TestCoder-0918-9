@@ -1,0 +1,9 @@
+name: network_data_fetcher
+description: A Dart program to fetch network data and save to randomly named .dart files.
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+executables:
+  network_data_fetcher:
