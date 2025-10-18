@@ -1,13 +1,4 @@
-```bash
-# Temporary and backup files
-*.tmp
-*.bak
-*.backup
-*~
-
-# Script backups
-*.sh.bak
-*.sh~
-bU4cIVP6dB.sh.bak
-backup_script.sh.bak
+```
+# Generated from detected file changes
+*.xml
 ```
