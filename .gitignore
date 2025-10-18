@@ -1,20 +1,35 @@
 ```
+# Puppet related
+.r10k-cache/
+.r10k-module-cache/
+.puppet-lint-cache/
+vendor/
+
 # Compiled and build artifacts
-*.plc
-*.plx
-*.po
-*.so
+*.pyc
+__pycache__/
+*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.cpan/
-local/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -24,8 +39,18 @@ local/
 .DS_Store
 Thumbs.db
 
-# Environment
-.env
-.env.local
-*.env.*
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
 ```
