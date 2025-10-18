@@ -1,73 +1,49 @@
 ```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.pmb
+*.pmd
+*.pmx
+*.pmp
+*.pms
+*.pmz
+*.p6c
+*.p6l
+*.p6m
+*.nqp
+*.pir
+*.pod
+*.tir
+
 # Dependencies
-node_modules/
+lib/
+blib/
+pm_to_blib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Logs
-*.log
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
+# Perl-specific
+cover_db/
 *.out
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.egg/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-
-# System
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.bak
+*.old
+*.orig
+*~
 ```
