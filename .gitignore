@@ -1,56 +1,28 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Django specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.db
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
+# Dart/Flutter build artifacts
+.dart_tool/
+.build/
+dist/
 
 # Dependencies
-venv/
-.venv/
-env/
-.ENV/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.DS_Store
-Thumbs.db
+.pub/
+.packages
 
-# IDE
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-.env.*
-!.env.example
-
-# Build and distribution artifacts
-dist/
-build/
-*.egg
-*.egg-info/
-*.so
-*.whl
-MANIFEST
-MANIFEST.in
+# OS
+.DS_Store
+Thumbs.db
 ```
