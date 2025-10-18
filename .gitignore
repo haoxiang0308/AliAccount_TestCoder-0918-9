@@ -1,1 +1,1 @@
-Nothing should be ignored since the added file 'load_and_summary.r' is a source code file (.r extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+Nothing should be ignored based on the provided file changes. The added file `word_freq_counter.pl` is a Perl source code file that should be tracked in version control.
