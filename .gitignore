@@ -1,12 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# XML files (if generated/temporary)
+*.xml
 
-# Logs and temp files
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 ```
