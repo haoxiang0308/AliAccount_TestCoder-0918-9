@@ -1,38 +1,31 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.out
+# Compiled Java/Scala classes
+*.class
 
-# Dependencies
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 
-# OS specific
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
+# Build artifacts
 dist/
+build/
 target/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
 ```
