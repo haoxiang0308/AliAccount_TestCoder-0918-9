@@ -1,33 +1,30 @@
 ```
 # Compiled and build artifacts
-*.css
-*.js
-*.min.css
-*.min.js
-*.map
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
+*.so
+*.dll
+*.a
+*.exe
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
@@ -36,49 +33,20 @@ htmlcov/
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
 .Python
 *.so
-
-# Build directories
+*.egg-info/
 dist/
 build/
-*.egg-info/
-
-# Virtual environments
-venv/
+.eggs/
 .venv/
-env/
-
-# Testing
-.pytest_cache/
+venv/
+.env/
 .mypy_cache/
+.pytest_cache/
+.tox/
 
-# Java/Gradle
-target/
-.gradle/
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# System files
+.DS_Store
+Thumbs.db
 ```
