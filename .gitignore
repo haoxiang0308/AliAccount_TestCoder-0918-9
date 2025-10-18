@@ -1,0 +1,11 @@
+```
+# Compiled and build artifacts
+*.go~
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
