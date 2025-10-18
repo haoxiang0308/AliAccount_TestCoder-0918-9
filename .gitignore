@@ -1,27 +1,35 @@
 ```
-# Temporary/Generated PHP files
-*.php.bak
-*.tmp
-*.log
+# Configuration files
+*.ini
 
 # Environment files
 .env
 .env.local
-.env.*
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
 # Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
+*.pyc
+__pycache__/
 
-# Build artifacts and dependencies
+# Build artifacts
+dist/
+build/
+target/
+
+# Dependencies
 node_modules/
-vendor/
-composer.lock
-*.phar
-
-# System files
-.DS_Store
-Thumbs.db
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
 ```
