@@ -1,15 +1,43 @@
 ```
-# R-specific files
-*.rds
-*.RData
-*.rdata
-.Rhistory
-.Rprofile
-.Rproj.user/
-```
+# Environment files
+.env
+.env.local
+.env.*
 
-Wait, let me reconsider - the files listed are `.r` files which are source code files, not build artifacts or temporary files. According to rule #6, if the change list contains only source files (like `.r` files), I should output an empty .gitignore.
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-```
+# Editors
+.vscode/
+.idea/
 
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
