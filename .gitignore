@@ -1,53 +1,74 @@
 ```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-**/.tmp/
-**/pkg/
+# Configuration and XML files
+*.xml
 
-# General temp and build artifacts
+# Backup and temporary config files
+*~
+*.bak
 *.tmp
-*.log
-*.out
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
+# Environment and local config
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editor and IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies and build directories
-node_modules/
-venv/
-.venv/
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-dist/
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+
+# Build directories
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-*.coverage
+dist/
+*.egg
+*.egg-info/
+dist/
+sdist/
+.coverage
+.tox/
+.cover/
 
 # Compressed files
 *.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 *.gz
-*.tar
-*.tgz
 *.bz2
 *.xz
 *.7z
@@ -62,8 +83,20 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
+# Test and coverage
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.coverage
+nosetests.xml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
