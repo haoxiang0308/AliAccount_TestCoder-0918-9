@@ -1,28 +1,39 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.build/
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
 dist/
+build/
+out/
+lib/
 
 # Dependencies
-.pub/
-.packages
-
-# Logs
-*.log
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# System
 .DS_Store
 Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
 ```
