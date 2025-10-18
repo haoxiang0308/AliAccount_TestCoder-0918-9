@@ -1,1 +1,31 @@
-Nothing should be ignored based on the provided file changes, as only a Python source file (`lambda_5nglkec4.py`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled files
+*.cr
+
+# Backup and swap files
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
