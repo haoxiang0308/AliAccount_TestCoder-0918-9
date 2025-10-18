@@ -1,52 +1,111 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Docker related
+.dockerenv
+Dockerfile
 
 # Dependencies
-vendor/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution artifacts
-dist/
-build/
-target/
-
-# Python
+# Python specific
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-*.so
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
 
-# Go specific
-*.a
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-*.prof
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output
+coverage/
+.nyc_output/
+coverage/
+
+# Java specific
+target/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+!src/main/**
+!src/test/**
+
+# Build outputs
+dist/
+build/
+target/
+out/
+_output/
+public/
 
 # Compressed files
 *.zip
@@ -71,4 +130,11 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
 ```
