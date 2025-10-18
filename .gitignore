@@ -1,1 +1,21 @@
-Nothing should be ignored based on the provided file changes. The added files (`backup_script.sh` and `test_file.txt`) are regular source/config files that should be tracked in version control.
+```
+# PowerShell cache and temporary files
+~$*.ps1
+*.tmp
+*.temp
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
