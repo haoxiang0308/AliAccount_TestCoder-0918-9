@@ -1,3 +1,22 @@
-LoginForm.vue is a source code file and should not be ignored. The change list contains only a source file (LoginForm.vue) and no build artifacts, dependencies, or temp files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-(empty — output nothing)
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.
+```
