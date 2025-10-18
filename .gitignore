@@ -1,28 +1,5 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.build/
-dist/
-
-# Dependencies
-.pub/
-.packages
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+# SQL query files - assuming this is a data/config file
+# No build artifacts, dependencies, or temp files detected
+# Source files should not be ignored
 ```
