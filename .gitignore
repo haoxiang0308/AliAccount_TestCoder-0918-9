@@ -1,11 +1,29 @@
 ```
-# Compiled and build artifacts
-*.go~
+# Puppet related
+*.pp.bak
+*.pp~/
+*.rb.bak
+*.rb~/
 
-# Temp files
+# Dependencies
+modules/
+.r10k/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
