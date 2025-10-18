@@ -1,7 +1,4 @@
 ```
-# R-specific build artifacts and temp files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
+# API response files
+api_response_*.json
 ```
