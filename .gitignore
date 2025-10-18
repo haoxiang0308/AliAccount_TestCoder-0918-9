@@ -1,5 +1,48 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-gitlab-ci-config-*.yml
+# JSON files that appear to be generated/test data
+*numbers_*.json
+
+# Node.js/JavaScript build artifacts
+node_modules/
+*.js.map
+*.min.js
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python (if this becomes a Python project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Dependency directories
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
