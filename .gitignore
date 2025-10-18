@@ -1,71 +1,60 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Ruby specific
+*.rbx
+*.rbc
+*.so
 *.o
-*.obj
-*.exe
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.jar
+*.war
+*.ear
 *.dll
 *.so
 *.a
+*.lib
+*.obj
 *.out
+*.exe
+*.bin
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+.bundle/
+vendor/bundle/
+vendor/ruby/
 
 # System files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Environment
+.env
+.env.local
+.env.
+.envrc
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+```
+
+Wait, let me reconsider this. The added files are just two Ruby source files (`person.rb` and `person_0ab80617.rb`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
+
+```
+
 ```
