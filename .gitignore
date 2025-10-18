@@ -1,10 +1,21 @@
-Looking at the added files:
-- `"lambda_function_$(openssl` - appears to be a malformed or temporary file
-- `lambda_function_719428d24d67dd72.py` - this is a Python source file
+```
+# VBA/Basic files
+*.bas
 
-Since these appear to be source code files (Python files) and not build artifacts, dependencies, or temporary files that should be ignored, no rules need to be added to .gitignore.
+# Compiled files
+*.obj
+*.tlb
+*.vbw
+*.vba
+*.dsr
 
-The file `"lambda_function_$(openssl` might be a temporary/transient file, but it's not clear from the naming that it should be systematically ignored.
+# Backup files
+*.bak
+*.~*
+*~
+```
+
+Wait, I need to reconsider this. The .bas files appear to be source code files, not build artifacts or temporary files. According to rule 7, I should not ignore source code files unless they are clearly generated or sensitive. Since these appear to be VBA source files, they should not be in .gitignore.
 
 ```
 
