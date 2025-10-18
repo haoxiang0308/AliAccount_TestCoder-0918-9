@@ -1,26 +1,25 @@
-```bash
-# Temporary shell script files
-*.sh~
-
-# Logs and temp files
-*.tmp
+```
+# LaTeX auxiliary files
+*.aux
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Backup and swap files
-*~
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.xml
+*.synctex(busy)
 ```
