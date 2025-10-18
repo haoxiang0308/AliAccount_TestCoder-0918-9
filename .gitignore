@@ -1,4 +1,38 @@
 ```
-# PowerShell script backups/temps
-*.ps1
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+Pods/
+Carthage/
+.swiftlint.yml
+*.xcodeproj/
+*.xcworkspace/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# iOS/Mac build artifacts
+*.app
+*.ipa
+*.dSYM/
+build/
+DerivedData/
 ```
