@@ -1,1 +1,42 @@
-(task_list_pRIGs1.md is a markdown file, which is a source/config file, so no need to add to .gitignore)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+target/
+*.jar
+*.war
+*.class
+
+# Editors
+.idea/
+*.iml
+*.iws
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build systems
+.gradle/
+build/
+dist/
+```
