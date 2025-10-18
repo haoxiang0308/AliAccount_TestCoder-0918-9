@@ -1,4 +1,12 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Shell script artifacts
+*.sh.swp
+*.sh.swo
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
