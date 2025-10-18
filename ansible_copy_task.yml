@@ -1,0 +1,13 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy source file with random name
+      copy:
+        src: /workspace/source_file.txt
+        dest: "/workspace/copied_file_{{ 1000 | random }}.txt"
+      register: copy_result
+
+    - name: Display the name of the copied file
+      debug:
+        msg: "File copied to {{ copy_result.dest }}"

@@ -1,25 +1,3 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+# Configuration and source files only - no build artifacts, dependencies, or temp files to ignore
 ```
