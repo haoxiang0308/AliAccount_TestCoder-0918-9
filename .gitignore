@@ -1,29 +1,27 @@
 ```
-# Puppet related
-*.pp.bak
-*.pp~/
-*.rb.bak
-*.rb~/
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-modules/
-.r10k/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
