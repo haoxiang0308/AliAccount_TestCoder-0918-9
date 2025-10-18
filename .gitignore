@@ -1,75 +1,50 @@
 ```
-# Compiled files
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-
-# MATLAB/Simulink specific
-*.mat
-*.fig
-*.m~
-*~
-```
-# MATLAB specific
-*.mex*
-*.fig
-*.mat
-*.slx
-*.mdl
-*.sfx
-*.p
-*.prj
-*.asv
-*.scc
-*.m~
-*~
-# Dependencies and build directories
-build/
-dist/
-target/
+# Dependencies
 node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-htmlcov/
 
-# Logs and temporary files
-*.log
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
-!.env.example
 
-# Editor/IDE files
+# Logs
+*.log
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-.DS_Store
-Thumbs.db
+*.tmp
 
-# OS generated files
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.out
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.egg/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# System
 .DS_Store
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 
 # Compressed files
@@ -91,18 +66,8 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-
-# MATLAB specific
-*.mex*
-*.fig
-*.mat
-*.slx
-*.mdl
-*.sfx
-*.p
-*.prj
-*.asv
-*.scc
-*.m~
-*~
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
