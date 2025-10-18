@@ -1,0 +1,13 @@
+```
+# Temporary files
+*.tmp
+*.temp
+
+# Generated HTML files
+*.html
+
+# Environment files
+.env
+.env.local
+.env.*
+```
