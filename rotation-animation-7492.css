@@ -1,0 +1,36 @@
+/* CSS Animation for Rotation */
+
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  border-radius: 50%;
+  animation: rotateAnimation 2s linear infinite;
+}
+
+@keyframes rotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alternative: Rotate with different timing functions */
+.rotating-slow-to-fast {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  border-radius: 50%;
+  animation: rotateAnimation 3s ease-in-out infinite;
+}
+
+/* Rotate with different transform-origin */
+.rotating-offset {
+  width: 100px;
+  height: 100px;
+  background-color: #f39c12;
+  animation: rotateAnimation 1.5s linear infinite;
+  transform-origin: bottom left;
+}
