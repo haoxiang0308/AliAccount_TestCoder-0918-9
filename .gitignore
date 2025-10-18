@@ -1,35 +1,13 @@
-```
-# Configuration files
-*.ini
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
+```bash
+# Temporary and backup files
 *.tmp
-*.swp
-*.swo
+*.bak
+*.backup
+*~
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-__pycache__/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
+# Script backups
+*.sh.bak
+*.sh~
+bU4cIVP6dB.sh.bak
+backup_script.sh.bak
 ```
