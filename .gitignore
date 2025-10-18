@@ -1,3 +1,1 @@
-LoginForm.vue is a source code file and should not be ignored. The change list contains only a source file (LoginForm.vue) and no build artifacts, dependencies, or temp files.
-
-(empty — output nothing)
+(task_list_pRIGs1.md is a markdown file, which is a source/config file, so no need to add to .gitignore)
