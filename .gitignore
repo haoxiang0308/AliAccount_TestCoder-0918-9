@@ -1,1 +1,44 @@
-Nothing should be ignored based on the provided file changes. The added file 'SQh3BnJAHg.lua' is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
+# Build artifacts
+nimcache/
+build/
+dist/
+
+# Dependencies
+.nimble/
+v1/
+v2/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```
