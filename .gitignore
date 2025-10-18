@@ -1,3 +1,38 @@
-(restart_service_playbook.yml is a source/config file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled Java/Scala classes
+*.class
 
-(empty — output nothing)
+# Scala build artifacts
+*.jar
+*.war
+*.ear
+*.tar
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+target/
+build/
+dist/
+
+# Dependency directories
+node_modules/
+lib/
+```
