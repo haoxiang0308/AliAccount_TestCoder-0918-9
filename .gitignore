@@ -1,5 +1,41 @@
 ```
-# Thrift generated files
-*.thrift.gen/
-gen-*/
+# Compiled and build artifacts
+*.class
+*.jar
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build system
+build/
+dist/
 ```
