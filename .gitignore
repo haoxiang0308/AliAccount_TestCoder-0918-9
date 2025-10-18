@@ -1,1 +1,29 @@
-Nothing should be ignored in this case, as the added files are source code files (.kt files) and there are no build artifacts, dependencies, or temporary files in the changes list.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
