@@ -1,72 +1,8 @@
 ```
-# Zig build artifacts and dependencies
-zig-*/
-**/zig-cache/
-**/zig-out/
-
-# Compressed files
-*.tar.xz
-
-# Dependencies and build artifacts
-**/node_modules/
-**/build/
-**/dist/
-**/target/
-**/.zig-cache/
-**/deps/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+#Temp files
 *.tmp
+tmp.*
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+#Logs
 *.log
-
-# Virtual environments
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Configuration and temporary files
-.env
-.env.local
-.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Compression artifacts
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
 ```
