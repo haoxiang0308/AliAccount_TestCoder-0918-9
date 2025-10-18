@@ -1,0 +1,9 @@
+2023-10-01 10:00:01 INFO Application started
+2023-10-01 10:00:05 ERROR Database connection failed
+2023-10-01 10:00:10 INFO User login successful
+2023-10-01 10:00:15 ERROR Invalid user credentials
+2023-10-01 10:00:20 INFO Processing request
+2023-10-01 10:00:25 ERROR File not found
+2023-10-01 10:00:30 ERROR Database connection failed
+2023-10-01 10:00:35 INFO Request completed
+2023-10-01 10:00:40 ERROR Invalid user credentials
