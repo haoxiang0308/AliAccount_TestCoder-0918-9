@@ -1,16 +1,4 @@
 ```
-# Puppet related
-*.pp.bak
-*.rb.bak
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
+# CI/CD
+.gitlab-ci.yml
 ```
