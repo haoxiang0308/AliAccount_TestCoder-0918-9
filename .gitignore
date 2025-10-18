@@ -1,21 +1,12 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
+# Temporary and backup files
+*.tmp
+*.swp
+*.swo
 
-# Compressed archives
-*.tar.xz
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+# Shell script backups
+*.sh~
+
+# Logs
+*.log
 ```
