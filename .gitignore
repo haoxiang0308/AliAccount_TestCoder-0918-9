@@ -1,4 +1,19 @@
 ```
-#Generated based on file changes
-*.ads
+# Compiled files
+*.plc
+*.plx
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
