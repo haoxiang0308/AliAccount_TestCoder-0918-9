@@ -1,13 +1,27 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+*.lock
+Gemfile.lock
+.rspec
+Guardfile
+.rake
+junit
+*.junit
+*.rej
+
+# Environment
+.env
+.env.local
+.env.
 
 # Dependencies
-build/
-dist/
+vendor/bundle/
+.bundle/
 
 # Logs and temp files
 *.log
@@ -17,9 +31,10 @@ dist/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# System
+.DS_Store
+Thumbs.db
 ```
