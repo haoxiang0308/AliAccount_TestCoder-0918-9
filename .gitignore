@@ -1,29 +1,25 @@
 ```
-# Configuration and XML files
-*.xml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Backup and temporary config files
-*~
-*.bak
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
 
-# Environment and local config
-.env
-.env.local
-*.env.*
-
-# Editor and IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+# Environment
+.env
+.env.local
+.env.*
 
 # Coverage
 coverage/
@@ -40,35 +36,50 @@ __pycache__/
 *.egg-info/
 .eggs/
 
-# Node.js
+# Go
+*.a
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+cover.out
+
+# Node
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-
-# Build directories
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+target/
+.gradle/
 build/
-dist/
-*.egg
-*.egg-info/
-dist/
-sdist/
-.coverage
-.tox/
-.cover/
+!build/src/main/**
+!build/classes/**
+!build/resources/**
 
-# Compressed files
+# C/C++
+*.i
+*.s
+*.su
+*.gcda
+*.gcno
+*.gcov
+*.lcov
+*.stackdump
+
+# Compression
 *.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
 *.gz
+*.tar
+*.tgz
 *.bz2
 *.xz
 *.7z
@@ -83,20 +94,260 @@ sdist/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Test and coverage
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-.coverage
-nosetests.xml
-
-# OS generated files
+# System
 .DS_Store
-.DS_Store?
-._*
+Thumbs.db
 .Spotlight-V100
 .Trashes
 ehthumbs.db
+Icon?
+desktop.ini
+
+# IDE
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+.vs/
+.vscode-test/
+
+# Testing
+*.coverage
+coverage.xml
+nosetests.xml
+test-results/
+junit.xml
+
+# CI
+.github/
+.gitlab/
+
+# OS
+.DS_Store
 Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
+.swp
+.swo
+
+# Cache
+.hpc
+.cobertura/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Distribution
+dist/
+build/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+ENV/
+
+# Configuration
+config/
+secrets/
+.envrc
+.env.local
+.env.dev
+.env.test
+.env.prod
+.env.staging
+.env.backup
+.env.save
+.env~
+.env.backup~
+.env.save~
+
+# Documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+*.out
+*.pid
+*.seed
+*.dump
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+
+# IDE specific
+.idea/
+*.iml
+*.iws
+.vscode/
+.vs/
+
+# Web
+*.min.js
+*.min.css
+public/dist/
+public/build/
+public/css/
+public/js/
+
+# Python virtual env
+venv/
+.venv/
+env/
+ENV/
+.ENV/
+env.bak/
+.venv.bak/
+
+# Go build
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go test
+*.test
+
+# Go coverage
+cover.out
+
+# Go tools
+tools/tools.go
+
+# Go modules
+go.sum
+go.mod
+
+# Go vendor
+vendor/
+
+# Go cache
+.gocache/
+.gopath/
+.goxc/
+.goxc.json
+.goxc.yaml
+.goxc.yml
+
+# Go profiling
+*.prof
+*.trace
+
+# Go generated
+*.pb.go
+*.pb.gw.go
+*.pb.validate.go
+
+# Go binaries
+bin/
+cmd/
+internal/
+pkg/
+scripts/
+
+# Go test cache
+.gocache/
+.gocache-test/
+
+# Go build cache
+.gocache/
+.gocache-build/
+
+# Go module cache
+.gomodcache/
+.gocache-mod/
+
+# Go workspace
+.gocache-work/
+
+# Go plugin
+*.so
+
+# Go runtime
+.goroot/
+.gopath/
+
+# Go environment
+.gocache-env/
+
+# Go dependencies
+.gocache-deps/
+
+# Go vendor dependencies
+vendor/
+
+# Go tools dependencies
+.gocache-tools/
+
+# Go test dependencies
+.gocache-test-deps/
+
+# Go build dependencies
+.gocache-build-deps/
+
+# Go module dependencies
+.gocache-mod-deps/
+
+# Go workspace dependencies
+.gocache-work-deps/
+
+# Go runtime dependencies
+.gocache-runtime-deps/
+
+# Go environment dependencies
+.gocache-env-deps/
+
+# Go cache dependencies
+.gocache-cache-deps/
+
+# Go test cache dependencies
+.gocache-test-cache-deps/
+
+# Go build cache dependencies
+.gocache-build-cache-deps/
+
+# Go module cache dependencies
+.gocache-mod-cache-deps/
+
+# Go workspace cache dependencies
+.gocache-work-cache-deps/
+
+# Go runtime cache dependencies
+.gocache-runtime-cache-deps/
+
+# Go environment cache dependencies
+.gocache-env-cache-deps/
+
 ```
