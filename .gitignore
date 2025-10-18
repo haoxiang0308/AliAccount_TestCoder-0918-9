@@ -1,1 +1,28 @@
-Nothing to ignore - the change list contains only a Ruby source file (.rb) which should not be ignored.
+```
+# Compiled files
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
