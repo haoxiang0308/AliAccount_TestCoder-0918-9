@@ -1,29 +1,37 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.log
-.crash
-.lock.hcl
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
 
-# General
-.DS_Store
-Thumbs.db
+# Dependencies
+.opam/
+_dbuild/
+esy.lock/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
+*.native
+*.byte
+*.run
+*.opt
 ```
