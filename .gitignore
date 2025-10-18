@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `mysql_select_xtfc59eq.py` is a Python source file that should be tracked in version control.
+Nothing to ignore - the change list contains only a Ruby source file (.rb) which should not be ignored.
