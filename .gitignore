@@ -1,16 +1,95 @@
 ```
-# Shell script backup/temp files
-*.sh.swp
-*.sh~
-EW4JbaJCt7.sh.bak
-EW4JbaJCt7.sh~
+# Generated .gitignore for Go project
 
-# Temp files
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.out
+
+# Go build artifacts
+*.test
+*.prof
+coverage.out
+
+# Dependency management
+vendor/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 *.tmp
-*~
-.swp
-.swo
 
 # Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+
+# Virtual environments (if any Python present)
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# MyPy cache
+.mypy_cache/
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, let me reconsider this. The added files are just two Go source files (`print_numbers.go` and `random_numbers_1760810937.go`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that would require ignoring.
+
+```
+
 ```
