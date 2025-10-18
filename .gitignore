@@ -1,4 +1,25 @@
 ```
-# PowerShell script backups/temps
-*.ps1
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
