@@ -1,1 +1,13 @@
-(random_7f2d6d3001.rb)
+```
+# Backup and temp files
+*.bak.*
+*.tmp
+*.swp
+*.swo
+
+# Shell script backups
+*_script_*.sh
+
+# Test files
+test_file.txt.bak.*
+```
