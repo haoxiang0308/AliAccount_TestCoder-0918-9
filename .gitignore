@@ -1,27 +1,21 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsi
-*.fsx~
-*.fsi~
-
-# Dependencies
-.paket/
-.packages/
-bin/
-obj/
-
-# Logs and temp files
+# Log files
 *.log
-*.tmp
+
+# Perl temporary files
+*.pl~
+
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
 
-# Editors
-.vscode/
-.idea/
-*.userprefs
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
