@@ -1,18 +1,29 @@
 ```
-# Configuration and setup files
-*.pp
+# Dependencies
+node_modules/
 
-# Logs and temp files
-*.log
+# Package manager
+package-lock.json
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Temporary files
 *.tmp
-*.swp
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
