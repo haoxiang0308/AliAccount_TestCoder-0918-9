@@ -1,21 +1,73 @@
 ```
-# Logs and temp files
+# Compiled files
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.exe
+*.dll
+*.nupkg
+*.cache
+*.pidb
+*.userosscache
+*.sln.docstates
+
+# Dependencies
+packages/
+node_modules/
+bower_components/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.userprefs
+*.sln.docstates
+*.userosscache
+*.sln.user
+*.user
+*.aps
+*.pidb
 *.log
-*.tmp
-*.swp
+*.ilk
+*.iobj
+*.ipdb
+*.unopt
+*.dat
+
+# Visual Studio Code
+.vscode/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Perl specific
-*.pl~
-*.plx~
-*.pm~
-*.t~
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
 ```
