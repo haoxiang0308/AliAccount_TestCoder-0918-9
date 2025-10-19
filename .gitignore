@@ -1,6 +1,33 @@
 ```
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
-tmp.*
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution and build
+dist/
+build/
+target/
 ```
