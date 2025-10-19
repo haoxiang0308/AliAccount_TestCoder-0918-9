@@ -1,42 +1,55 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
 *.o
 *.obj
 *.out
-build/
-dist/
 
 # Dependencies
-.nimble/
-nimcache/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# System files
+# Distribution
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# Node
+node_modules/
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# System
 .DS_Store
 Thumbs.db
 ```
