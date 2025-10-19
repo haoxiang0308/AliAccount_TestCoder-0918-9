@@ -1,59 +1,37 @@
 ```
-# GraphQL
-*.graphql
+# Erlang/OTP
+.erl
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.swf
+*.swc
 
-# Dependencies
-node_modules/
+# Common build artifacts
+ebin/
+_build/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 .env.*
 
-# Build artifacts
-dist/
-build/
-target/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-
-# Compiled
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache
-.mypy_cache/
-.pytest_cache/
-.gradle/
 ```
