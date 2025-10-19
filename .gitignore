@@ -1,25 +1,74 @@
 ```
-# LaTeX auxiliary files
-*.aux
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Configuration files
+*.toml
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
+
+# Build artifacts
+dist/
+build/
+target/
 *.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex
-*.nav
-*.snm
-*.vrb
-*.run.xml
-*.bcf
-*.xml
-*.synctex(busy)
+*.exe
+*.dll
+*.so
+*.a
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
