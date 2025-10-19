@@ -1,31 +1,146 @@
 ```
+# Puppet files
+*.pp.bak
+*.pp~
+
 # Compiled and build artifacts
-*.vcd
+*.pyc
+__pycache__/
+*.class
 *.o
 *.obj
-*.bin
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-*.lib
-*.a
-*.so
-*.dll
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# Simulation and synthesis tools
-sim/
-synth/
-*.vvp
-*.fst
-*.ghw
-work/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+.rbenv-gemsets
+.rbenv-version
+.gem/
+.gems/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.tar.gz
+hs_err_pid*
+
+# C/C++ specific
+*.o
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.obj
+
+# Go specific
+*.exe
+*.test
+*.prof
+vendor/
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+.Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
