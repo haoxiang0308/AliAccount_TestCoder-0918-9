@@ -1,23 +1,28 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.zig-cache
+# Compiled Elixir files
+*.beam
 
 # Dependencies
 deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+_build/
+ebin/
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
 ```
