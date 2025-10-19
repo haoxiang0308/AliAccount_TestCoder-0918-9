@@ -1,44 +1,38 @@
 ```
-# Test files
-*.test.js
-test-*.js
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# OCaml compiled files
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
 *.exe
-*.dll
-*.so
-*.a
 *.out
 
+# OCaml build artifacts
+_dune/
+_build/
+*.native
+*.byte
+
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+.opam/
+esy.lock/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # System files
 .DS_Store
 Thumbs.db
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
