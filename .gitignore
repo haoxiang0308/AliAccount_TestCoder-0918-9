@@ -2,21 +2,42 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.exe
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.log
 
-# Dependencies
+# Dependencies and build directories
 build/
 dist/
+lib/
+obj/
 
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
+*.bak
 *.swp
+
+# Simulation and synthesis tools
+*.pb
+*.d
+*.cache
+*.jou
+*.log
+*.mw
+*.sdf
+*.sdo
+*.vstf
+*.wdb
+*.wlf
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
