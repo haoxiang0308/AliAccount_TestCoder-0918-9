@@ -1,1 +1,36 @@
-(random_7f2d6d3001.rb)
+```
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.dsm
+
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
