@@ -1,0 +1,10 @@
+Log File: test.log
+Total Errors Found: 5
+========================================
+Error 1: 2023-10-20 10:30:16 ERROR Database connection failed
+Error 2: 2023-10-20 10:30:19 ERROR Failed to process request
+Error 3: 2023-10-20 10:30:20 CRITICAL System overload
+Error 4: 2023-10-20 10:30:22 FATAL Authentication exception
+Error 5: 2023-10-20 10:30:23 ERROR Connection timeout
+
+Analysis completed on: Mon Oct 20 15:37:30 2025
