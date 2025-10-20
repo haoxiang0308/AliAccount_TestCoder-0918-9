@@ -1,4 +1,27 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfplan
+terraform.tfstate.backup
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
