@@ -1,0 +1,17 @@
+# Makefile for compiling a C program
+CC = gcc
+CFLAGS = -Wall -g
+
+# Default target
+all: hello
+
+# Rule to compile the C program
+hello: hello.c
+	$(CC) $(CFLAGS) -o hello hello.c
+
+# Clean build files
+clean:
+	rm -f hello
+
+# Phony targets
+.PHONY: all clean
