@@ -1,21 +1,31 @@
 ```
-# Generated files
-*.js
-
-# Build artifacts
-dist/
-build/
-*.min.js
-*.bundle.js
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
 # Dependencies
-node_modules/
+lib/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.iml
+*.ipr
+*.iws
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
