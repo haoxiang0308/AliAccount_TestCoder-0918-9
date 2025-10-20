@@ -1,29 +1,31 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.log
-.crash
-.lock.hcl
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-# General
-.DS_Store
-Thumbs.db
+# Erlang-specific
+.eunit/
+.rebar3/
+_asn1/
+_mib/
+.coverage/
+.erlang.cookie
+
+# Dependencies
+deps/
+_build/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
+# System
+.DS_Store
+Thumbs.db
 ```
