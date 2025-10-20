@@ -1,0 +1,14 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy source file with random destination name
+      copy:
+        src: /path/to/source/file.txt
+        dest: "/tmp/copy_{{ 999999 | random | to_uuid }}.txt"
+        mode: '0644'
+      register: copy_result
+
+    - name: Display the copied file name
+      debug:
+        msg: "File copied to: {{ copy_result.dest }}"
