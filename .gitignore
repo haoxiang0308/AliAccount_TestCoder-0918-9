@@ -1,1 +1,30 @@
-Nothing should be ignored in this case, as the only added file is a Python source file (.py) which should be tracked in version control.
+```
+# Compiled files
+*.cr
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+dist/
+build/
+```
