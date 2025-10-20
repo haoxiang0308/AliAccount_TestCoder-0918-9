@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided file changes. The added file `mysql_select_xtfc59eq.py` is a Python source file that should be tracked in version control.
+```
+# Backup files
+*backup_*.txt
+backup_*.sh
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+```
