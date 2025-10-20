@@ -1,12 +1,1 @@
-```
-# Swap result files
-swap_result_*.txt
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-```
+*.m
