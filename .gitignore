@@ -1,50 +1,32 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
+# Temporary and generated files
 *.tmp
+*.temp
 *.swp
 *.swo
 
-# Editors
-.vscode/
-.idea/
+# Environment files
+.env
+.env.local
+*.env.*
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
