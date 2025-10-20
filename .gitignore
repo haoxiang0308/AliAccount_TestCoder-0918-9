@@ -1,29 +1,11 @@
 ```
-# Dependencies
-node_modules/
-
-# Package manager
-package-lock.json
-
-# Build artifacts
-dist/
-build/
-target/
-
 # Temporary files
 *.tmp
+temp_*
+
+# Solidity files (if generated)
+*.sol
+
+# Logs
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
