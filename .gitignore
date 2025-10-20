@@ -1,5 +1,27 @@
 ```
-# Thrift generated files
-*.thrift.gen/
-gen-*/
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Dependencies
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
