@@ -1,16 +1,10 @@
 ```
-# Compiled files
-*.hs~
-*.o
-*.hi
+# Backup files
+*backup*
 
-# Logs and temp files
-*.tmp
-*.log
+# Script files (if they are temporary)
+*.sh
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Test files
+test_file.txt
 ```
