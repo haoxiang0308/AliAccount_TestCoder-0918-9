@@ -1,51 +1,57 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.pyc
-*.class
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Lua-specific ignores
+*.lua.c
+*.luac
+.luacache
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
+# Dependencies and build artifacts
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+dist/
+*.so
+*.dll
+*.dylib
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment and temp files
 .env
 .env.local
-*.env.*
+*.tmp
+*.log
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
+*.coverage
+
+# Python artifacts (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js artifacts (if mixed project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Gradle artifacts (if mixed project)
+.gradle/
+build/
+
+# MyPy cache (if mixed project)
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
@@ -66,4 +72,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
