@@ -2,11 +2,12 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.hi
+*.out
 
 # Dependencies
-dist/
-build/
+venv/
+.venv/
+__pycache__/
 
 # Logs and temp files
 *.log
@@ -16,4 +17,8 @@ build/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
