@@ -1,37 +1,9 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*.o
-*.obj
-
-# Dependencies
-.opam/
-_dbuild/
-esy.lock/
-
-# Logs and temp files
-*.log
 *.tmp
+*.temp
+*.log
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.merlin
-*.native
-*.byte
-*.run
-*.opt
+*.swo
+.DS_Store
+Thumbs.db
 ```
