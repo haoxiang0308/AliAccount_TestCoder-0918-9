@@ -1,11 +1,45 @@
 ```
-# Temporary files
-*.tmp
-temp_*
+# Configuration files
+*.ini
 
-# Solidity files (if generated)
-*.sol
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Editor/IDE files
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
