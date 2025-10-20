@@ -1,5 +1,1 @@
-```
-# Swap files
-*swap_*.txt
-swap_template
-```
+Nothing should be ignored based on the provided file changes. The added file 'tyrpuzoa.erl' appears to be a source code file that should be tracked in version control.
