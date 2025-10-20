@@ -1,47 +1,11 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.ds_store
-
-# Python build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
+# Backup and temp files
+backup_*
 *.tmp
-*.temp
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Shell scripts (if they are temporary)
+*.sh
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
+# Test files
+test_*
 ```
