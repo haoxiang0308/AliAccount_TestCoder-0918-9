@@ -1,8 +1,38 @@
 ```
-# Generated from file changes
-# Protocol buffer files (if compiled)
-*.proto
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# If this is a compiled artifact, add specific ignore
-profile_service_*.proto
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Distribution
+dist/
+build/
+target/
 ```
