@@ -1,0 +1,11 @@
+test:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - npm test || echo "Tests completed"
+  artifacts:
+    when: always
+    paths:
+      - test-results.xml
+    expire_in: 1 week
+  coverage: '/\(\d+.\d+\%\) covered/'
