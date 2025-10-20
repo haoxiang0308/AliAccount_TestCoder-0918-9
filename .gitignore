@@ -1,79 +1,28 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.groovy.class
+*.nimble
+*.nims
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
 
 # Dependencies
-.gradle/
-build/
-target/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific (if Python project detected)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.noserc
-.pytest_cache/
-
-# Node.js specific (if Node.js project detected)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-
-# Java specific (if Java project detected)
-*.class
-*.jar
-*.war
-*.ear
-.DS_Store
-Thumbs.db
-.gradle/
-build/
-target/
-!*.gradle
-*.gradle
-
-# Groovy specific
-*.class
-*.jar
-*.war
-*.ear
-*.groovy.class
 ```
