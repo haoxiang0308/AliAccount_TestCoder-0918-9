@@ -1,5 +1,74 @@
-(button-style-2847.css is a source file, so no ignores needed)
+```
+# F# compiled files
+*.fsx~
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.cache
 
-```css
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies and build artifacts
+packages/
+bin/
+obj/
+out/
+target/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Distribution artifacts
+dist/
+build/
+coverage/
+htmlcov/
+.coverage
+*.tar.gz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
