@@ -1,15 +1,3 @@
 ```
-# R-specific files
-*.rds
-*.RData
-*.rdata
-.Rhistory
-.Rprofile
-.Rproj.user/
-```
-
-Wait, let me reconsider - the files listed are `.r` files which are source code files, not build artifacts or temporary files. According to rule #6, if the change list contains only source files (like `.r` files), I should output an empty .gitignore.
-
-```
-
+*.html
 ```
