@@ -1,5 +1,48 @@
-(button-style-2847.css is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala~
+*.sc~
 
-```css
+# Dependencies
+target/
+lib/
+project/target/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.tasty
+*.jar
+*.class
+lib_managed/
+src_managed/
+project/project/
 ```
