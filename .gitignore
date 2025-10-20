@@ -1,43 +1,40 @@
-*.dart_tool/
-*.packages
-*.lock
-pubspec.lock
-build/
-.dart_tool/
-**/generated_*.dart
-**/*.g.dart
-**/.*.swp
-**/.*.swo
-*.log
-*.tmp
-*.env
-*.env.local
-.env
-.env.local
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-dist/
-target/
-.gradle/
 .mypy_cache/
 .pytest_cache/
-coverage/
-htmlcov/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -60,3 +57,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
