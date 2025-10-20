@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <application>
+        <name>MyApplication</name>
+        <version>1.0.0</version>
+        <environment>production</environment>
+    </application>
+    
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <name>myapp_db</name>
+        <username>admin</username>
+        <password>secret123</password>
+    </database>
+    
+    <server>
+        <host>0.0.0.0</host>
+        <port>8080</port>
+        <timeout>30000</timeout>
+        <maxConnections>100</maxConnections>
+    </server>
+    
+    <logging>
+        <level>INFO</level>
+        <file>/var/log/myapp.log</file>
+        <maxSize>10MB</maxSize>
+        <backupCount>5</backupCount>
+    </logging>
+    
+    <features>
+        <authentication enabled="true"/>
+        <caching enabled="true"/>
+        <monitoring enabled="false"/>
+    </features>
+</configuration>
