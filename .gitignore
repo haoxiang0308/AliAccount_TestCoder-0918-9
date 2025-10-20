@@ -1,13 +1,19 @@
 ```
-# Backup and temp files
-*.bak.*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Shell script backups
-*_script_*.sh
+# Environment
+.env
+.env.local
+*.env.*
 
-# Test files
-test_file.txt.bak.*
+# Editors
+.vscode/
+.idea/
 ```
