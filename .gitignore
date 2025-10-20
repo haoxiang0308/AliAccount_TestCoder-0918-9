@@ -1,31 +1,31 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.po
-*.so
-*.o
-*.obj
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
 
 # Dependencies
-.cpan/
-local/
+Pods/
+Carthage/
+build/
+DerivedData/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
 ```
