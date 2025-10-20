@@ -1,4 +1,4 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# No build artifacts, dependencies, or temp files detected
+# Only markdown files added, no ignores needed
 ```
