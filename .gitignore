@@ -1,19 +1,17 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-lib/
-target/
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -21,11 +19,39 @@ target/
 # Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
 
-# OS generated files
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest
+. pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
