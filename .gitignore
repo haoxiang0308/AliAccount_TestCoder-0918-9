@@ -1,1 +1,22 @@
-(random_7f2d6d3001.rb)
+```
+# Data files
+*.csv
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
