@@ -1,16 +1,16 @@
 ```
-# GraphQL files
-.graphql
+# Compiled files
+*.hs~
+*.o
+*.hi
 
-# Temporary/Generated GraphQL files
-*.graphql.tmp
-*.graphql.swp
+# Logs and temp files
+*.tmp
+*.log
 
-# Editor/IDE files
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
-*.tmp
-
-# Logs
-*.log
 ```
