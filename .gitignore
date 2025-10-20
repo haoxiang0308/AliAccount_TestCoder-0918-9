@@ -1,9 +1,9 @@
 ```
-# Docker
-.dockerenv
-.dockerignore
+# Configuration and deployment files
+*.yaml
+*.yml
 
-# Environment
+# Environment and sensitive files
 .env
 .env.local
 .env.*
@@ -13,14 +13,13 @@
 
 # Temporary files
 *.tmp
-*.temp
-*~
-.swp
-.swo
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Build artifacts
+dist/
+build/
+target/
 
 # Dependencies
 node_modules/
@@ -28,29 +27,15 @@ venv/
 .venv/
 __pycache__/
 *.egg-info/
-.Python
 .pytest_cache/
 .mypy_cache/
 .coverage
+coverage/
 htmlcov/
 
-# Build artifacts
-dist/
-build/
-target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-*.pyc
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -75,4 +60,12 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 ```
