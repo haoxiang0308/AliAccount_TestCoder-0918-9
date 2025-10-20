@@ -1,8 +1,17 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.o
+*.obj
+*.ali
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
 
 # Logs and temp files
+*.log
 *.tmp
 *.swp
 
@@ -14,4 +23,19 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
+
+# Package managers
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
 ```
