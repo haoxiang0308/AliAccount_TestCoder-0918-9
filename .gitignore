@@ -1,40 +1,99 @@
 ```
-# Ruby specific
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-*.lock
-Gemfile.lock
-.rspec
-Guardfile
-.rake
-junit
-*.junit
-*.rej
-
-# Environment
-.env
-.env.local
-.env.
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.class
+*.pyc
+*.o
+*.obj
+*.out
+*.dll
+*.lib
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
 # Dependencies
-vendor/bundle/
-.bundle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.packages
+.project
+.vs/
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# System
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+*.bak
+*.backup
+
+# Environment
+.env
+.env.local
+.env.*
+.envrc
+
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+desktop.ini
+*.nupkg
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Testing
+*.pytest_cache/
+.mypy_cache/
+.hypothesis/
 ```
