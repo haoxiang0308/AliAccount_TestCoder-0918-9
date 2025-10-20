@@ -1,12 +1,21 @@
 ```
-# Compiled and build artifacts
-*.html
-
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
-# Editors
-.vscode/
-.idea/
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Form submissions and temporary data
+form_submissions.txt
+*.json
 ```
