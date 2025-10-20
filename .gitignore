@@ -1,12 +1,54 @@
-```
+```matlab
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
+
+# MATLAB cache and temporary files
+*.prj
+*.slx
+*.sfx
+*.slddc
+*.sdf
+*.matlab
+
 # Temporary files
 *.tmp
-temp_*
-
-# SQL query files (if they are auto-generated)
-*.sql
-!*.sql  # Keep all .sql files unless specifically auto-generated
+*.temp
+*~
 
 # Logs
 *.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and distribution
+dist/
+build/
+target/
+out/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
