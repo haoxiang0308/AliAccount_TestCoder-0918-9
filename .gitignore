@@ -1,2 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added files (`number_processor.fsx` and `tqHDBxTKJU.txt`) are source code and text files that should be tracked in version control.
-packages-microsoft-prod.deb
+```
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+```
