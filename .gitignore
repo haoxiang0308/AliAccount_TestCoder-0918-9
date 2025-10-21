@@ -1,49 +1,13 @@
-```markdown
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
+#Compiled and build artifacts
 *.pyc
-__pycache__/
-
-# Build artifacts
-dist/
-build/
+*.class
 *.o
+*.exe
+*.dll
+*.so
+*.a
 *.obj
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -66,4 +30,30 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.*
+.env.local
+.DS_Store
+Thumbs.db
+coverage/
+htmlcov/
+.cov
+.cov.*
+.coverage
+.coverage
+.pytest_cache/
+.mypy_cache/
+target/
+.gradle/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/ 
+.vscode/
+.idea/
