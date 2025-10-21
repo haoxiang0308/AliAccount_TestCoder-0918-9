@@ -1,78 +1,13 @@
-```
-# Compiled files
-*.mex*
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dll
 *.exe
-
-# MATLAB/Simulink specific
-*.mat
-*.fig
-*.m~
-*~
-```
-# MATLAB specific
-*.mex*
-*.fig
-*.mat
-*.slx
-*.mdl
-*.sfx
-*.p
-*.prj
-*.asv
-*.scc
-*.m~
-*~
-# Dependencies and build directories
-build/
-dist/
-target/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-htmlcov/
-
-# Logs and temporary files
-*.log
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-.env.*
-!.env.example
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-
-# OS generated files
-.DS_Store
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Compressed files
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -91,18 +26,36 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-
-# MATLAB specific
-*.mex*
-*.fig
-*.mat
-*.slx
-*.mdl
-*.sfx
-*.p
-*.prj
-*.asv
-*.scc
-*.m~
-*~
-```
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+#System files
+.DS_Store
+Thumbs.db
+#Environment files
+.env
+.env.local
+.env.*
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
