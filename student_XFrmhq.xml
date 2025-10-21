@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <id>12345</id>
+    <firstName>Иван</firstName>
+    <lastName>Петров</lastName>
+    <email>ivan.petrov@example.com</email>
+    <phone>+71234567890</phone>
+    <university>Московский государственный университет</university>
+    <faculty>Факультет вычислительной математики и кибернетики</faculty>
+    <course>3</course>
+    <specialty>Прикладная математика и информатика</specialty>
+    <dateOfBirth>2002-05-15</dateOfBirth>
+    <address>
+        <city>Москва</city>
+        <street>Ленинский проспект</street>
+        <house>1</house>
+    </address>
+</student>
