@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package profile;
+
+// Profile message definition
+message Profile {
+  string id = 1;
+  string name = 2;
+  string email = 3;
+  int32 age = 4;
+  string bio = 5;
+  repeated string interests = 6;
+  string created_at = 7;
+}
+
+// Request message for getting a profile
+message GetProfileRequest {
+  string profile_id = 1;
+}
+
+// Response message for getting a profile
+message GetProfileResponse {
+  Profile profile = 1;
+  bool success = 2;
+  string error_message = 3;
+}
+
+// Profile service definition
+service ProfileService {
+  // Get a profile by ID
+  rpc GetProfile (GetProfileRequest) returns (GetProfileResponse);
+}
