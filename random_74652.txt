@@ -1,0 +1,3 @@
+After swap:
+Value A: 6.28
+Value B: 3.14
