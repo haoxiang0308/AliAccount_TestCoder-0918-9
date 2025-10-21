@@ -1,3 +1,73 @@
-(database_config.ini is a config file that should not be ignored, and there are no build artifacts, dependencies, or temp files in the changes)
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.war
+*.zip
+*.tar
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-(empty - output nothing)
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+.env.local
+.env.*
+.julia/
+.julia-*/
+.julia-build/
+.julia-cache/
+.target/
+target/
+.gradle/
+.build/
+build/
+dist/
+htmlcov/
+coverage/
+.coverage
+.mypy_cache/
+.pytest_cache/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+*.backup
+*.rej
+*.orig
+
+# System files
+.DS_Store
+Thumbs.db
