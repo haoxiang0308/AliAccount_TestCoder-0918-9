@@ -1,27 +1,64 @@
-```
 # Compiled and build artifacts
-*.fsx
-*.fsi
-*.fsx~
-*.fsi~
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
 # Dependencies
-.paket/
-.packages/
-bin/
-obj/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
-*.userprefs
+*.swp
+*.swo
+*.log
+*.tmp
 
-# OS generated files
+# System and environment files
 .DS_Store
 Thumbs.db
-```
+.env
+.env.local
+.env.*
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
