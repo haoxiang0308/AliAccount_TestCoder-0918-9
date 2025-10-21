@@ -1,42 +1,62 @@
-```
-# Compiled and build artifacts
+#Compiled and build artifacts
+*.pyc
 *.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-
-# Dependencies
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+dist/
+build/
 target/
-*.jar
-*.war
-*.class
-
-# Editors
-.idea/
-*.iml
-*.iws
-
-# Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+*.swo
+*.log
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# Build systems
+.mypy_cache/
+.pytest_cache/
+#Dependencies
+.venv/
+venv/
+node_modules/
+julia-*/
+zig*/
 .gradle/
-build/
-dist/
-```
+#Editors and IDEs
+.vscode/
+.idea/
+#System files
+.DS_Store
+Thumbs.db
+#Environment files
+.env
+.env.local
+.env.*
