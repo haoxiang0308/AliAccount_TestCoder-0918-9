@@ -1,36 +1,63 @@
-```
-# Compiled files
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
 *.exe
+*.dll
+*.so
+*.a
 *.out
-
-# Build artifacts
-_build/
-_dbuild/
-*.native
-*.byte
-
-# Dependencies
-.opam/
-.dune/
-esy.lock/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 *.log
 *.tmp
-
-# System files
+*.swp
+*.swo
+*.env
+*.env.*
+.env
+.env.local
 .DS_Store
 Thumbs.db
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
