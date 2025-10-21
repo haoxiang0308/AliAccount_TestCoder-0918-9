@@ -1,11 +1,64 @@
-Looking at the added files:
-- `"lambda_function_$(openssl` - appears to be a malformed or temporary file
-- `lambda_function_719428d24d67dd72.py` - this is a Python source file
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-Since these appear to be source code files (Python files) and not build artifacts, dependencies, or temporary files that should be ignored, no rules need to be added to .gitignore.
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-The file `"lambda_function_$(openssl` might be a temporary/transient file, but it's not clear from the naming that it should be systematically ignored.
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-```
+# System and environment files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
 
-```
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
