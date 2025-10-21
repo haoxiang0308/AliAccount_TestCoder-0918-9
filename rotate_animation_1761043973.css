@@ -1,0 +1,46 @@
+/* CSS animation for rotation */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* Define the rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alternative: Rotate with different timing functions */
+.rotating-slow-to-fast {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate 3s cubic-bezier(0.2, 0.8, 0.4, 1) infinite;
+}
+
+/* Continuous rotation with easing */
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Rotate on hover effect */
+.rotate-hover {
+  transition: transform 0.5s ease;
+}
+
+.rotate-hover:hover {
+  transform: rotate(180deg);
+}
