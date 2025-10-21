@@ -1,0 +1,60 @@
+# Makefile with compile and clean targets
+
+# Compiler
+CC = gcc
+CXX = g++
+
+# Compiler flags
+CFLAGS = -Wall -Wextra -O2
+CXXFLAGS = -Wall -Wextra -std=c++17 -O2
+
+# Source directory
+SRCDIR = src
+
+# Build directory
+BUILDDIR = build
+
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.c $(SRCDIR)/*.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.c=$(BUILDDIR)/%.o)
+OBJECTS := $(OBJECTS:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Executable name
+TARGET = myprogram
+
+# Default target - compile the program
+all: compile
+
+# Compile target
+compile: $(TARGET)
+
+# Link the executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+	@echo "Compilation completed: $(TARGET)"
+
+# Compile source files into object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.c
+	@mkdir -p $(BUILDDIR)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Clean target - remove build artifacts
+clean:
+	rm -rf $(BUILDDIR) $(TARGET)
+	@echo "Clean completed"
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  all     - Compile the program (default)"
+	@echo "  compile - Compile the program"
+	@echo "  clean   - Remove build artifacts"
+	@echo "  help    - Show this help message"
+
+.PHONY: all compile clean help
