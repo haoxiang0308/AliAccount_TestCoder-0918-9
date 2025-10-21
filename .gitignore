@@ -1,60 +1,66 @@
-```
-# Ruby specific
-*.rbx
-*.rbc
-*.so
-*.o
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
 *.class
-*.jar
-*.war
-*.ear
+*.o
+*.obj
+*.exe
 *.dll
 *.so
 *.a
-*.lib
-*.obj
 *.out
-*.exe
-*.bin
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
 # Dependencies
-.bundle/
-vendor/bundle/
-vendor/ruby/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-.Trashes
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.
-.envrc
-
-# Editor/IDE
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
-\#*\#
-/.emacs.desktop
-/.emacs.desktop.lock
-```
+*.log
+*.tmp
 
-Wait, let me reconsider this. The added files are just two Ruby source files (`person.rb` and `person_0ab80617.rb`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
+# Environment files
+.env
+.env.local
+.env.*
 
-```
+# System files
+.DS_Store
+Thumbs.db
 
-```
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
