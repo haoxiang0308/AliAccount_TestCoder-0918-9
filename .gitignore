@@ -1,11 +1,44 @@
-```
 # Compiled and build artifacts
-*.go~
+*.class
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.a
+*.exe
 
-# Temp files
+# Dependencies
+node_modules/
+venv/
+.venv/
+.target/
+.gradle/
+
+# Build output
+dist/
+build/
+target/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
+*.swo
 
-# Logs
-*.log
-```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
