@@ -1,5 +1,6 @@
-```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.exe
@@ -7,30 +8,66 @@
 *.so
 *.a
 *.out
+*.class
+*.jar
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
 # Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+.julia/
+.julia-*/
+.julia-*
+julia-*/
+zig*/
 target/
-Cargo.lock
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 
-# Coverage
+# Coverage and test reports
 coverage/
 htmlcov/
 .coverage
+.coverage.*
+.coverage.*
 
-# Rust-specific
-**/*.rs.bk
-```
+# Environment files
+.env
+.env.local
+.env.*
