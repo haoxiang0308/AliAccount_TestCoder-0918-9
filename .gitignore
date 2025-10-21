@@ -1,25 +1,66 @@
-```
-# Compiled and build artifacts
-*.ji
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-
-# Dependencies
-.julia/
-.julia_scratch/
-*.jl.cov
-*.jl.info
-
-# Logs and temp files
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
 *.swp
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Editors
-.julia_project/
-.julia_environment/
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Coverage and testing
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
 coverage/
-.junit/
-```
+htmlcov/
+.coverage
+
+#System files
+.DS_Store
+Thumbs.db
