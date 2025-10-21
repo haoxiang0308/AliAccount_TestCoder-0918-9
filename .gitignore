@@ -1,49 +1,70 @@
-```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.pmb
-*.pmd
-*.pmx
-*.pmp
-*.pms
-*.pmz
-*.p6c
-*.p6l
-*.p6m
-*.nqp
-*.pir
-*.pod
-*.tir
-
-# Dependencies
-lib/
-blib/
-pm_to_blib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment and build artifacts
 .env
 .env.local
 .env.*
+*.env
 
-# Editors
+# Compiled and binary files
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependency directories
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.julia/
+.julia-*/
+.zig/
+julia-*/
+
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
+*.tmp
 
-# Perl-specific
-cover_db/
-*.out
-*.bak
-*.old
-*.orig
-*~
-```
+# Build and distribution directories
+dist/
+build/
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
