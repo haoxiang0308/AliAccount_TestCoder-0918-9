@@ -1,82 +1,17 @@
-```
-# Compiled and build artifacts
+#Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Editor/IDE files
-.vscode/
-.idea/
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.PyCharm
-.pytest_cache/
-.mypy_cache/
-
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-
-# TypeScript/JavaScript build output
-*.js.map
-*.ts.map
-*.jsx.map
-*.tsx.map
-
-# Angular specific
-.angular/
-dist/
-tmp/
-coverage/
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -99,4 +34,38 @@ coverage/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-cache/
+.julia-*/
+.julia-*/
+.julia-*/
+.julia-*/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Caches and build outputs
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+dist/
+build/
