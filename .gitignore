@@ -1,26 +1,59 @@
-```
-# Compiled and build artifacts
-*.mex*
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-
-# Dependencies
-octave-workspace/
-__pycache__/
-*.oct
-
-# Logs and temp files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 *.log
 *.tmp
 *.swp
+*.swo
+.DS_Store
+Thumbs.db
 
-# Editors
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
 .vscode/
 .idea/
 
-# MATLAB/Octave specific
-*.mat
-*.fig
-*.m~
-```
+#Environment files
+.env
+.env.local
+.env.*
