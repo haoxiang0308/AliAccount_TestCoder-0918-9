@@ -1,61 +1,13 @@
-```
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.Python
-*.egg-info/
-.eggs/
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -79,78 +31,36 @@ __pycache__/
 *.tar.xz
 *.tar.zst
 
-# MyPy
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
 .mypy_cache/
-
-# Pytest
 .pytest_cache/
-
-# JavaScript/Node
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-hs_err_pid*
-
-# C/C++
-*.o
-*.a
-*.obj
-*.exe
-*.dll
-*.so
-*.dylib
-
-# Go
-*.o
-*.a
-*.swp
-*~
-.DS_Store
-.svn/
-CVS/
-
-# Ruby
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-spec/reports/
-test/tmp/
-test/version_tmp/
-tmp/
-
-# Rust
 target/
-Cargo.lock
+.gradle/
 
-# PHP
-*.phar
-.php_cs.cache
-.php_history
-.phpunit.result.cache
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# C#
-*.sln
-*.csproj
-*.user
-*.suo
-*.obj
-*.exe
-*.pdb
-*.userprefs
-[Bb]in/
-[Oo]bj/
-```
+# Environment files
+.env
+.env.local
+.env.*
 
-Wait, let me reconsider this. The only added file is `fibonacci_1760813638105856620.js` which is a JavaScript source file. This appears to be a regular source code file, not a build artifact or dependency. No build artifacts, dependencies, or temporary files are present in the change list.
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
 
-```
-
-```
+# System files
+.DS_Store
+Thumbs.db
