@@ -1,23 +1,2 @@
-```
-# Compiled and build artifacts
-*.css.map
-*.css.gz
-*.css.br
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-```
+django_view_$(date
+django_view_hz2md56bj3.py
