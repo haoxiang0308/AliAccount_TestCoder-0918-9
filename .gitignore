@@ -1,21 +1,2 @@
-```
-# Log files
-*.log
-
-# Perl temporary files
-*.pl~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+student_12585dd81900a273.xml
+student_info.xml
