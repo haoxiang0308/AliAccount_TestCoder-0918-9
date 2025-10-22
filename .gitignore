@@ -1,15 +1,24 @@
-```
-# Compiled and build artifacts
+```plaintext
+#Compiled and build artifacts
+*.pyc
+pycache/
 *.o
 *.obj
-*.out
-
-# Logs and temp files
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
+#Environment
+.env
+.env.local
+.env.*
+#Editors
 .vscode/
 .idea/
 ```
