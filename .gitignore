@@ -1,38 +1,11 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
+# Temporary/Generated files
+"hello_world_$(date
+hello_world_1761127891884342948.html
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
+*.swo
 # Editors
 .vscode/
 .idea/
-
-# Build and compilation
-build/
-dist/
-*.a
-*.so
-*.dll
-*.exe
-```
