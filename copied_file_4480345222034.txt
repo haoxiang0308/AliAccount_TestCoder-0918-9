@@ -1,0 +1,1 @@
+This is the source file that will be copied by the Ansible task.
