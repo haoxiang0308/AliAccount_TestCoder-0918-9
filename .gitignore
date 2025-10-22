@@ -1,23 +1,24 @@
-```
-# Compiled and build artifacts
-*.class
-*.groovy.class
-
-# Dependencies
-.gradle/
+```plaintext
+#Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
 build/
-
-# Logs and temp files
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
+#Environment
 .env
 .env.local
-*.env.*
-
-# Editors
+.env.*
+#Editors
 .vscode/
 .idea/
 ```
