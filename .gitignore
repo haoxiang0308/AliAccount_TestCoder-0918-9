@@ -1,62 +1,43 @@
-#Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.log
-*.tmp
-*.swp
-*.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-#Dependencies
-venv/
-.venv/
-__pycache__/
-dist/
+# Swift files
+*.swiftdoc
+*.swiftmodule
+
+# Build artifacts
 build/
-target/
-.gradle/
-.julia/
-.julia-*/
-.julia-*
-.julia/
-.julia/
-#Editors and IDEs
-.vscode/
-.idea/
-#Environment files
+DerivedData/
+
+# Xcode
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserdata
+*.moved-aside
+*.playground
+*.playgroundstate
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
 .env.*
-#Coverage and test artifacts
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.DS_Store
+
+# Dependencies
+Pods/
+.carthage/
+.swiftlint.yml
+.swift-version
+Package.resolved
+.swiftpm/
