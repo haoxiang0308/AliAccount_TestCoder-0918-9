@@ -1,29 +1,45 @@
-# Dart网络数据获取程序
+# Elixir 编译时信息宏
 
-这个Dart程序包含一个异步函数，用于获取网络数据并将其保存到随机命名的.dart文件中。
+这个项目定义了一个Elixir宏，用于在编译时打印系统信息并将其保存到随机命名的.ex文件中。
 
-## 功能说明
+## 文件说明
 
-- `fetchAndSaveNetworkData(url)`: 异步获取指定URL的网络数据
-- `_generateRandomFileName()`: 生成随机命名的.dart文件名
-- 将获取的数据保存到随机命名的.dart文件中
+- `compiler_info_macro.ex`: 包含宏定义的主文件
+- `test_macro.exs`: 测试宏功能的示例文件
+- `compile_info_*.ex`: 随机命名的编译时信息保存文件（每次运行都会生成新的文件）
 
-## 代码结构
+## 宏功能
 
-`network_data_fetcher_simple.dart` 包含以下主要部分：
+`print_and_save_compile_info()` 宏执行以下操作：
 
-1. 异步函数 `fetchAndSaveNetworkData(String url)` - 用于获取网络数据
-2. 辅助函数 `_generateRandomFileName()` - 生成随机文件名
-3. 主函数示例 - 演示如何使用该功能
+1. 收集编译时信息：
+   - 时间戳
+   - Elixir版本
+   - OTP版本
+   - 当前文件路径
+   - 当前行号
+   - 模块名
+   - 函数信息
+
+2. 在终端打印编译时信息
+
+3. 生成随机后缀的文件名（例如：`compile_info_a1b2c3d4e5f6.ex`）
+
+4. 将编译时信息保存到随机命名的.ex文件中
 
 ## 使用方法
 
-1. 确保已安装Dart SDK
-2. 运行 `dart pub get` 安装依赖
-3. 运行 `dart network_data_fetcher_simple.dart` 执行程序
+```elixir
+defmodule YourModule do
+  import CompilerInfo
 
-## 注意事项
+  def your_function do
+    print_and_save_compile_info()  # 在编译时执行并保存信息
+    # 你的代码
+  end
+end
+```
 
-- 程序使用Dart内置的HttpClient进行网络请求
-- 随机文件名由8位随机数字和字母组成
-- 程序会处理网络请求错误并抛出异常
+## 实现细节
+
+宏利用了Elixir的元编程能力，在编译时执行并收集环境信息。使用`:crypto.strong_rand_bytes/1`生成随机后缀，确保每次运行生成不同的文件名。
