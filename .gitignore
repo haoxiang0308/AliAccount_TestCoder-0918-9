@@ -1,1 +1,8 @@
-Nothing to output - the change list contains only a markdown file (task_list_YFk5ES.md) which is a source/config file and should not be ignored.
+```
+# Logs and temp files
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
