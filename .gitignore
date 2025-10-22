@@ -1,36 +1,15 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
+# Generated VBA and Python files
+*.vba
+*.bas
+generate_random_vba.py
 
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.gcov
-*.profraw
-*.profdata
+# Log files
+*.log
 
 # System files
 .DS_Store
 Thumbs.db
-```
