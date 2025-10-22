@@ -1,31 +1,3 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.o
-*.obj
-*.bin
-*.out
 
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Simulation and synthesis tools
-sim/
-synth/
-*.vvp
-*.fst
-*.ghw
-work/
 ```
