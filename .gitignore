@@ -8,6 +8,10 @@
 *.so
 *.a
 *.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -30,26 +34,35 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
-target/
-*.log
-*.tmp
-*.swp
-*.swo
-*.log
-.coverage
-coverage/
-htmlcov/
 .mypy_cache/
 .pytest_cache/
-__pycache__/
-.env
-.env.local
-.env.
+target/
+.gradle/
+julia-*/
+zig*/
+
+#Editors and IDE
 .vscode/
 .idea/
-.node_modules/
-.julia-*/
-.zig*/
-.gradle/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
