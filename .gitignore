@@ -1,27 +1,17 @@
-# Compiled and build artifacts
-*.so
-*.dll
-*.exe
-*.out
-*.a
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.dylib
-*.debug
-
-# Julia-specific directories and files
-julia-*/
-lib/julia/
-share/doc/julia/html/
-share/julia/compiled/
-share/julia/base.cache
-share/julia/cert.pem
-share/julia/julia-config.jl
-
-# Dependency directories
-dist/
-build/
-target/
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -44,3 +34,31 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+julia-*/
+zig*/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
