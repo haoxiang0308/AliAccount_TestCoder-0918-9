@@ -1,23 +1,22 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.css.gz
-*.css.br
-
-# Logs and temp files
-*.log
+#Compiled and build artifacts
+max_finder
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+#Logs and temp files
 *.tmp
 *.swp
-
-# Environment
+*.swo
+#Environment
 .env
 .env.local
-.env.*
-
-# Editors
+.env.
+#Editors
 .vscode/
 .idea/
-
-# Dependencies
-node_modules/
 ```
