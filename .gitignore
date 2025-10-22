@@ -1,42 +1,46 @@
-```r
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-
-# Compiled files
+# Compiled and build artifacts
 *.so
-*.o
 *.dll
+*.exe
+*.out
+*.a
+*.o
+*.obj
 *.dylib
+*.debug
 
-# Dependencies and packages
+# Julia-specific directories and files
+julia-*/
+lib/julia/
+share/doc/julia/html/
+share/julia/compiled/
+share/julia/base.cache
+share/julia/cert.pem
+share/julia/julia-config.jl
+
+# Dependency directories
+dist/
+build/
+target/
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 *.tar.gz
-.Rpackages
-
-# Temporary files
-*~
-*.bak
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-```
+*.tar.bz2
+*.tar.xz
+*.tar.zst
