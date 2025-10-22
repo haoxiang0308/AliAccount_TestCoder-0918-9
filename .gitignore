@@ -1,15 +1,17 @@
-```
-# LaTeX build artifacts
-*.aux
+# Python compiled files
+*.pyc
+__pycache__/
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
