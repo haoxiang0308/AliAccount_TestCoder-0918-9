@@ -1,38 +1,17 @@
-```
-# Dependencies
-node_modules/
-
-# Build outputs
-dist/
-build/
-coverage/
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editor/IDE
-.vscode/
-.idea/
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
-
-# Logs
-*.log
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# System
-.DS_Store
-Thumbs.db
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -51,4 +30,33 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-```
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+#Dependencies
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-*
+.julia/
+.julia/
+#Editors and IDEs
+.vscode/
+.idea/
+#Environment files
+.env
+.env.local
+.env.*
+#Coverage and test artifacts
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
