@@ -1,11 +1,2 @@
-# Temporary/Generated files
-"hello_world_$(date
-hello_world_1761127891884342948.html
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-# Editors
-.vscode/
-.idea/
+```
+```
