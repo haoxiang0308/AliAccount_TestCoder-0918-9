@@ -1,6 +1,6 @@
 #Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
 *.exe
@@ -8,11 +8,10 @@ __pycache__/
 *.so
 *.a
 *.out
-*.class
-*.jar
-dist/
-build/
-target/
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -37,20 +36,20 @@ target/
 *.tar.zst
 
 #Dependencies
-.venv/
-venv/
 node_modules/
-.julia/
-julia-*/
-zig*/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
 
-#Editors and IDEs
+#Editors and IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 *.log
 *.tmp
 
@@ -60,8 +59,6 @@ target/
 .env.*
 
 #Coverage and test artifacts
-.coverage
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
+.coverage
