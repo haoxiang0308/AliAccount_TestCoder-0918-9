@@ -1,51 +1,13 @@
-```
-# XML files
-*.xml
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependency directories
-node_modules/
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.so
-*.dll
-*.exe
-*.out
-
-# Build artifacts
-dist/
-build/
-target/
 *.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
 *.a
-*.lib
-*.dylib
-*.jar
-*.war
-*.ear
-
-# Compression files
+*.out
 *.zip
 *.gz
 *.tar
@@ -69,7 +31,36 @@ target/
 *.tar.xz
 *.tar.zst
 
-# System files
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
 .DS_Store
 Thumbs.db
-```
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
