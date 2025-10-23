@@ -51,12 +51,14 @@ target/
 *.log
 *.tmp
 
-# Environment files
+# System and environment files
+.DS_Store
+Thumbs.db
 .env
 .env.local
 .env.*
 
-# Coverage and test artifacts
+# Coverage and test output
 coverage/
 htmlcov/
 .coverage
