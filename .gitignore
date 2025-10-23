@@ -1,13 +1,18 @@
 # Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.out
+*.class
+*.jar
+dist/
+build/
+target/
 *.zip
 *.gz
 *.tar
@@ -33,35 +38,12 @@
 
 # Dependencies
 node_modules/
-.venv/
 venv/
-__pycache__/
-dist/
-build/
+.venv/
+julia-*/
+zig*/
 target/
 .gradle/
-.julia/
-.julia-*/
-.julia-*/.cache/
-.julia-*/.git/
-.julia-*/.gitignore/
-.julia-*/.gitkeep/
-.julia-*/.gitattributes/
-.julia-*/.gitmodules/
-.julia-*/.travis.yml/
-.julia-*/.appveyor.yml/
-.julia-*/.circleci/
-.julia-*/.github/
-.julia-*/.gitlab/
-.julia-*/.pre-commit-config.yaml/
-.julia-*/.pre-commit/
-.julia-*/.flake8/
-.julia-*/.pylintrc/
-.julia-*/.mypy_cache/
-.julia-*/.pytest_cache/
-.julia-*/.coverage/
-.julia-*/coverage/
-.julia-*/htmlcov/
 
 # Editors and IDEs
 .vscode/
@@ -74,8 +56,14 @@ target/
 # Environment files
 .env
 .env.local
-*.env.*
-*.env.*
+.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 
 # System files
 .DS_Store
