@@ -1,0 +1,5 @@
+Swap Result
+=============
+Description: Integer swap example
+Value 1: 20
+Value 2: 10
