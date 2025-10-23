@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "data": {
+    "users": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice@example.com",
+        "active": true
+      },
+      {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob@example.com",
+        "active": false
+      },
+      {
+        "id": 3,
+        "name": "Carol Davis",
+        "email": "carol@example.com",
+        "active": true
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 10,
+      "total": 3
+    }
+  },
+  "timestamp": "2023-10-23T10:30:00Z",
+  "message": "Successfully retrieved user data"
+}
