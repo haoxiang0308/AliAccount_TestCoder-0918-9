@@ -1,100 +1,17 @@
-```
-# Compiled and build artifacts
-*.adb
-*.ali
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-
-# Dependencies
-.julia/
-.zig-cache/
-
-# Logs and temp files
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests.xml
-.pytest_cache/
-.mypy_cache/
-
-# Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-out/
-
-# C/C++
-*.a
-*.so
-*.dll
-*.exe
-*.out
-
-# Go
-*.o
-*.a
-*.swp
-
-# Ruby
-*.gem
-*.rbc
-.bundle/
-vendor/bundle/
-Gemfile.lock
-
-# Rust
-target/
-Cargo.lock
-
-# .NET
-*.dll
-*.exe
-bin/
-obj/
-Debug/
-Release/
-*.userprefs
-
-# Compression
+*.swo
 *.zip
 *.gz
 *.tar
@@ -118,7 +35,34 @@ Release/
 *.tar.xz
 *.tar.zst
 
-# System
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
 .DS_Store
 Thumbs.db
-```
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
