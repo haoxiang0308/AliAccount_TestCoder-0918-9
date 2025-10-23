@@ -1,0 +1,46 @@
+/* CSS Animation for Rotation */
+
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  border-radius: 50%;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alternative rotating elements */
+.rotating-square {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  animation: rotate 4s linear infinite;
+  margin: 20px;
+}
+
+.rotating-star {
+  width: 50px;
+  height: 50px;
+  background-color: #f39c12;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  animation: rotate 3s linear infinite;
+  margin: 20px;
+}
+
+/* Slower rotation animation */
+.slow-rotate {
+  animation: rotate 6s linear infinite;
+}
+
+/* Fast rotation animation */
+.fast-rotate {
+  animation: rotate 0.5s linear infinite;
+}
