@@ -1,0 +1,49 @@
+/* 旋转动画样式 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  border-radius: 10px;
+}
+
+/* 另一个旋转动画示例 - 更快的旋转 */
+.fast-rotating {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate 0.5s linear infinite;
+  border-radius: 50%;
+}
+
+/* 带边框的旋转元素 */
+.rotating-border {
+  width: 120px;
+  height: 120px;
+  border: 5px solid #2ecc71;
+  margin: 50px auto;
+  animation: rotate 3s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rotating-border::after {
+  content: '';
+  width: 60px;
+  height: 60px;
+  background-color: #f39c12;
+  border-radius: 50%;
+}
