@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file '48ufe8d89p.py' is a source code file that should be tracked in version control.
+```
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
+
+# If the SQL file is auto-generated or contains sensitive data
+insert_users_query_*.sql
+```
