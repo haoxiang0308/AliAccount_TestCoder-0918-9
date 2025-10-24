@@ -1,22 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# JSON files that appear to be API responses or temporary data
+*.json
 
-# Dependencies
-.julia/
-.zig-cache/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# If these are temporary API response files, ignore them
+api_response.json
+*qW03CxjTHyhV.json
 ```
