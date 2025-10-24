@@ -1,0 +1,23 @@
+---
+# Ansible playbook to restart a service
+- name: Restart a service
+  hosts: all
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: restarted
+      notify: 
+        - wait for service
+
+    - name: Reload systemd daemon
+      systemd:
+        daemon_reload: yes
+
+  handlers:
+    - name: wait for service
+      wait_for:
+        port: "{{ service_port | default(80) }}"
+        delay: 5
+        timeout: 30
