@@ -1,21 +1,32 @@
 ```
-# Log files
-*.log
+# Julia installation
+julia-1.9.3/
+julia.tar.gz
 
-# Perl temporary files
-*.pl~
+# Compiled Julia files
+*.ji
+*.so
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# Julia package manager
+*.tar.gz
+*.zip
 
-# System files
-.DS_Store
-Thumbs.db
+# Julia documentation
+/share/doc/julia/
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Julia stdlib artifacts
+/share/julia/compiled/
+/share/julia/stdlib/*/lib/
+/share/julia/base.cache
+
+# Julia configuration
+/share/julia/julia-config.jl
+/share/julia/cert.pem
+
+# Julia desktop integration
+/share/appdata/julia.appdata.xml
+/share/applications/julia.desktop
+
+# Julia man page
+/share/man/man1/julia.1
 ```
