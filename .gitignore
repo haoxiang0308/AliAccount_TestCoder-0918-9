@@ -1,31 +1,7 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.po
-*.so
-*.o
-*.obj
-
-# Dependencies
-.cpan/
-local/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+# R-specific build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata/
 ```
