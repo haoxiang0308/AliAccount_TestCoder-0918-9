@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file 'c98ad1ac6aaf2329.md' is a markdown source file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.Rda
+*.rds
+*.rda
+```
