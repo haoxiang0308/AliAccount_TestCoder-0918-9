@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added file 'WelcomeMessage.jsx' is a source code file that should be tracked in version control.
+```
+# Puppet files
+*.pp.bak
+*.pp~
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
