@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single Python source file being added without any build artifacts, dependencies, or temporary files.
