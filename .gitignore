@@ -1,1 +1,4 @@
-(Nothing to output - the added file 'ancestry_rules.pl' is a source code file (.pl indicates Perl) and no build artifacts, dependencies, or temporary files were detected in the changes.)
+```
+# VBA files are source code - not ignoring them
+# Only preserving existing rules if any
+```
