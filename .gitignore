@@ -1,1 +1,126 @@
-Nothing to output - the change list contains only a source file (.vue) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled files
+*.pp
+
+# Dependencies
+.julia/
+.zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.jruby_opts
+.gem
+Guardfile
+Rakefile
+README.md
+Gemfile
+Gemfile.lock
+/.bundle
+/lib/bundler
+/tmp/reports
+/rdoc
+/.yardoc
+/_yardoc
+/doc
+/.git/refs/heads/wip
+/coverage/
+/InstalledFiles
+/pkg/
+/test
+/spec/reports
+/test/tmp
+/test/version_tmp
+/tmp/
+*.rbc
+mkmf.log
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+target/
+.gradle/
+build/
+!build/src/main/**
+!build/src/test/**
+*.swp
+*~
+.project
+.idea/
+*.iws
+*.iml
+*.ipr
+.settings/
+.DS_Store
+*.log
+*.tmp
+*.temp
+*.orig
+*.rej
+*.bak
+*.backup
+*.save
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
