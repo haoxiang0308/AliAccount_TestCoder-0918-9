@@ -1,9 +1,4 @@
 ```
-*.tmp
-*.temp
-*.log
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
+# GraphQL schema files are source code and should not be ignored
+# The added user_schema.graphql file is a source file and should be tracked
 ```
