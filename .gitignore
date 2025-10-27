@@ -1,14 +1,4 @@
 ```
-# VBA specific
-*.vba~
-
-# Backup files
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.cr
 ```
