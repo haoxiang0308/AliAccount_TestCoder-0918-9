@@ -1,16 +1,6 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.o
-*.obj
-*.out
-
-# Dependencies
-Pods/
-Carthage/
-.build/
-DerivedData/
+```powershell
+# PowerShell script related ignores
+*.ps1
 
 # Logs and temp files
 *.log
@@ -20,40 +10,13 @@ DerivedData/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build directories
-build/
-dist/
-target/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
