@@ -1,0 +1,11 @@
+```
+# Temp files and backups
+*.tmp
+*.swp
+*~
+backup_*.sh
+"backup_script_*$(date"
+
+# Logs
+*.log
+```
