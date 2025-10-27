@@ -1,1 +1,10 @@
-(empty)
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Backup files
+*~
+.#*
+```
