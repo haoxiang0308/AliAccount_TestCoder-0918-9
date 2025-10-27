@@ -1,8 +1,4 @@
 ```
-# SQL query files that appear to be generated/test data
-*.sql
-
-# If these are test-related files, also ignore common test artifacts
-*.tmp
-*.log
+# Compiled and build artifacts
+*.r
 ```
