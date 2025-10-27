@@ -1,10 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Backup files
-*~
-.#*
-```
+Nothing should be ignored based on the provided file changes. The added files (LoginForm.vue, iTmZzCgfiy.vue) are source code files that should be tracked in version control.
