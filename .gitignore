@@ -1,4 +1,26 @@
 ```
 # Compiled and build artifacts
-*.ex
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+_build/
+crystal-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
