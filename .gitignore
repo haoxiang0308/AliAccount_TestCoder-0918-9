@@ -1,4 +1,11 @@
 ```
-node_modules/
-package-lock.json
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 ```
