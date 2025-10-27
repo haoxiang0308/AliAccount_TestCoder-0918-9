@@ -1,1 +1,51 @@
-Nothing should be ignored based on the provided file changes. The added files (`generate_ini.py` and `w19nz68snw.ini`) are source code and configuration files that should be tracked in version control.
+```fsharp
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsx
+*.fsscript
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.out
+
+# Build artifacts
+bin/
+obj/
+out/
+dist/
+build/
+target/
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.userprefs
+*.suo
+*.user
+*.cache
+*.pidb
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+```
