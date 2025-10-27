@@ -1,7 +1,1 @@
-```
-# GraphQL schema files
-*.graphql
-
-# Text files
-*.txt
-```
+(date-formatter.pipe.ts is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
