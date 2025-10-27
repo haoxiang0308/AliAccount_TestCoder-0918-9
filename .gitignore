@@ -1,39 +1,13 @@
 ```
-# Database files
-*.db
-example.db
-
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
+# Temporary and backup files
+*.backup
 *.tmp
 *.swp
-*.swo
 
-# Editors
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
+# Shell script backups
+*.sh.backup
+*.sh~
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+# General backup files
+*~
 ```
