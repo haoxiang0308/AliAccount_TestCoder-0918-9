@@ -1,25 +1,6 @@
 ```
-# User data files
-user_data_*.txt
-
-# Rust build artifacts
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.o
+*.s
+*.out
 ```
