@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-```
+Nothing to ignore - the added file 'mrblqwcgqw.py' is a source code file and should not be added to .gitignore.
