@@ -1,14 +1,3 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+```rust
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 ```
