@@ -1,1 +1,7 @@
-(empty)
+```
+# GraphQL schema files
+*.graphql
+
+# Text files
+*.txt
+```
