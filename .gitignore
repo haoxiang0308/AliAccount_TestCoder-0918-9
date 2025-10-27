@@ -1,3 +1,13 @@
-```rust
+```
+# System files
+*.deb
 
+# Temp files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
