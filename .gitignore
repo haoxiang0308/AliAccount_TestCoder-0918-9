@@ -1,1 +1,14 @@
-(numbers_loop.f90 is a source code file, so no files in the changes need to be ignored)
+```
+# VBA specific
+*.vba~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
