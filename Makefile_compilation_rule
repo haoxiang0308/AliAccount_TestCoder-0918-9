@@ -1,0 +1,17 @@
+# Makefile for C program compilation
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = program
+SOURCE = program.c
+
+# Default rule to build the program
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+# Clean rule to remove compiled files
+clean:
+	rm -f $(TARGET)
+
+# Phony targets
+.PHONY: clean all
+all: $(TARGET)
