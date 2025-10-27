@@ -1,1 +1,26 @@
-(date-formatter.pipe.ts is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.julia/
+*.julia/
+deps/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia_scratch/
+.repl_history.jl
+```
