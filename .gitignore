@@ -1,5 +1,20 @@
-```
-# Configuration files
-*.yml
-*.yaml
+```bash
+# Shell script backups and temp files
+*.sh~
+*.sh.bak
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
