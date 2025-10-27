@@ -1,1 +1,25 @@
-Nothing to ignore - the added file '7lxs9zx9jz.py' is a Python source code file and should be tracked in the repository.
+```
+# User data files
+user_data_*.txt
+
+# Rust build artifacts
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
