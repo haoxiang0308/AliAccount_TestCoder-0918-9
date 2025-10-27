@@ -1,51 +1,59 @@
-```fsharp
-# F# specific
-*.fsproj.user
-*.fsi
-*.fsx
-*.fsscript
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
 *.exe
 *.dll
 *.so
-*.dylib
-*.o
-*.obj
+*.a
 *.out
 
-# Build artifacts
-bin/
-obj/
-out/
-dist/
-build/
-target/
-
 # Dependencies
-.paket/
-packages/
 node_modules/
-
-# IDE
-.vscode/
-.idea/
-*.userprefs
-*.suo
-*.user
-*.cache
-*.pidb
-*.userosscache
-*.sln.docstates
-
-# Logs
-*.log
-*.tmp
-
-# Environment
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# OS
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+venv/
+ENV/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
 ```
