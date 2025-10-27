@@ -2,19 +2,8 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Environment files
 .env
 .env.local
 *.env.*
@@ -22,38 +11,39 @@ venv/
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
 
 # Python specific
-*.pyc
-__pycache__/
 *.pyo
 *.pyd
 .Python
-env/
-.venv/
-venv/
-ENV/
+*.so
+*.egg-info/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.whl
+*.zip
+*.tar.gz
+*.tar.bz2
 
-# MyPy
-.mypy_cache/
+# IDE and editor files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 
-# Pytest
-.pytest_cache/
-
+# Git
+.git/
 ```
