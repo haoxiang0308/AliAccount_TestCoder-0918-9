@@ -1,18 +1,11 @@
-```zig
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
-*.exe
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-deps/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -27,15 +20,4 @@ deps/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System
-.DS_Store
-Thumbs.db
 ```
