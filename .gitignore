@@ -1,6 +1,27 @@
-(student_grades_32506.lua matches the pattern of being a generated/temporary file based on the naming convention, so it should be ignored)
-
 ```
-# Generated/temporary Lua files
-*_32506.lua
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
