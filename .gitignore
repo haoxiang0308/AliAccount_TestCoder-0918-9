@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'form_handler_98473.php' is a source code file that should be tracked in version control.
+```
+# XML files
+*.xml
+```
