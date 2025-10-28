@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added files (LoginForm.vue, iTmZzCgfiy.vue) are source code files that should be tracked in version control.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
