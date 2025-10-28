@@ -1,4 +1,33 @@
 ```
-# Compiled files
-*.cr
+# Temp files
+*.tmp
+*~
+
+# Build artifacts
+*.o
+*.obj
+*.out
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
