@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a markdown file (.md) which is a source/config file and should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file `form_handler_dc7bf6e2779e5c48.php` appears to be a PHP source file, which should not be ignored.
