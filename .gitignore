@@ -1,15 +1,42 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+# Compiled and build artifacts
+*.jar
+*.class
+*.o
+*.obj
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Dependencies
+libs/
+lib/
+
+# Build directories
+build/
+target/
+dist/
+out/
+
+# Gradle
+.gradle/
+!gradle/
+gradle/
+
+# Kotlin
+.kotlin/
+kotlin-*/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
