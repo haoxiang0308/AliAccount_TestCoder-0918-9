@@ -1,3 +1,17 @@
-(crystal_queue.cr is a source file, so no ignores needed)
-
-(empty — output nothing)
+```
+# Compiled and build artifacts
+*.js
+dist/
+build/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+```
