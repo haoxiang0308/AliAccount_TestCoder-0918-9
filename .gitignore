@@ -1,23 +1,47 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.dll
+*.so
 *.exe
+*.class
 *.out
+
 # Dependencies
-.dune/
-# Editor/IDE files
-.vscode/
-*.swp
-*.swo
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
 # Logs and temp files
 *.log
 *.tmp
-# OCaml specific
-*.annot
-*.spot
-*.spit
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
