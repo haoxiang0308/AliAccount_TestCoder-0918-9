@@ -1,1 +1,23 @@
-Nothing needs to be added to .gitignore for this change list. The file 'TIxjDuBY.jsx' is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
+# Dependencies
+.dune/
+# Editor/IDE files
+.vscode/
+*.swp
+*.swo
+# Logs and temp files
+*.log
+*.tmp
+# OCaml specific
+*.annot
+*.spot
+*.spit
+```
