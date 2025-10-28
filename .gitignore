@@ -1,26 +1,8 @@
 ```
 # Compiled and build artifacts
-*.ji
 *.o
 *.obj
 *.out
-*.so
-*.dll
-*.exe
-
-# Dependencies
-.julia/
-*.julia/
-deps/
-dist/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.julia_scratch/
-.repl_history.jl
+find_max
+result_*.txt
 ```
