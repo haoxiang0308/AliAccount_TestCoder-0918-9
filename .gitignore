@@ -1,8 +1,1 @@
-```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
-```
+Nothing should be ignored based on the provided file changes. The added file '8rmNvvgC2b.jl' is a Julia source code file and should not be ignored.
