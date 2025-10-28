@@ -1,1 +1,52 @@
-(numbers_loop.f90 is a source code file, so no files in the changes need to be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.hi
+
+# Dependencies
+.stack-work/
+dist/
+dist-newstyle/
+cabal/
+.hie/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Haskell-specific
+.cabal-sandbox/
+cabal.sandbox.config
+*.dyn_o
+*.dyn_hi
+*.prof
+*.vix
+*.chi
+*.chs.h
+*.hs-boot
+*.hsc.h
+*.hsc.hs
+*.dump-*
+*.eventlog
+*.tix
+*.mix
+*.sigdata
+*.hiedata
+*.cache
+*.hcr
+*.travis-sandbox
+cabal-dev
+.hpc/
+.cabal/
+```
