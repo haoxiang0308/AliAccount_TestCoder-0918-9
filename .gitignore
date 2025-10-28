@@ -1,4 +1,1 @@
-```
-# GraphQL files
-*.graphql
-```
+Nothing to ignore - the added files are Python source files (.py) which should not be ignored.
