@@ -1,8 +1,5 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
+# CI/CD
+.gitlab-ci.yml
+*.yml
 ```
