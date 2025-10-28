@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The only added file is `RandomController.java`, which is a source code file and should not be ignored.
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+```
