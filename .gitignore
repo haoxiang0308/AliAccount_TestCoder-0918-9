@@ -1,1 +1,19 @@
-(ts)
+```
+# Temporary files
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Rust build artifacts
+target/
+Cargo.lock
+
+# Temporary data files
+**/user_data_*.txt
+```
