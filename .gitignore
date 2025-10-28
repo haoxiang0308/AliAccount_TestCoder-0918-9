@@ -1,51 +1,33 @@
 ```
-# Dependencies
-node_modules/
-
-# Environment
+*.log
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store
 .env
 .env.local
 .env.*
-
-# Package manager
-package-lock.json
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# IDE
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
-
-# Python
-__pycache__/
+.gradle/
 *.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 *.zip
 *.gz
 *.tar
