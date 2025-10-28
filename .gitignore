@@ -1,13 +1,5 @@
-```
-# Temporary and backup files
-*.backup
-*.tmp
-*.swp
+(button-style-283947.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
 
-# Shell script backups
-*.sh.backup
-*.sh~
+```gitignore
 
-# General backup files
-*~
 ```
