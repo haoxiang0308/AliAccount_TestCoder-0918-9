@@ -1,1 +1,54 @@
-Nothing should be ignored based on the provided file changes. The only added file is `RandomController.java`, which is a source code file and should not be ignored.
+```
+# Compiled files
+*.pyc
+*.pp
+
+# Cache directories
+__pycache__/
+pycache/
+
+# Build artifacts
+*.o
+*.obj
+*.out
+*.class
+*.dll
+*.so
+*.a
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+```
