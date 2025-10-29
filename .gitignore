@@ -1,3 +1,15 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
-
-Output: (empty - no output)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
