@@ -1,3 +1,34 @@
 ```
-YSQbuvEJek.f90
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.log
+
+# Simulation and synthesis outputs
+sim/
+sim_*/
+synth/
+synth_*/
+work/
+work_*/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
 ```
