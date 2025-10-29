@@ -1,0 +1,68 @@
+/* 旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 添加一个示例类，让元素在旋转时改变颜色 */
+.rotating-colorful {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate 4s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 旋转动画 - 更复杂的示例 */
+@keyframes complex-rotate {
+  0% {
+    transform: rotate(0deg) scale(1);
+    background-color: #3498db;
+  }
+  25% {
+    transform: rotate(90deg) scale(1.2);
+    background-color: #e74c3c;
+  }
+  50% {
+    transform: rotate(180deg) scale(1);
+    background-color: #2ecc71;
+  }
+  75% {
+    transform: rotate(270deg) scale(0.8);
+    background-color: #f39c12;
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+    background-color: #3498db;
+  }
+}
+
+.complex-rotating {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: complex-rotate 3s ease-in-out infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
