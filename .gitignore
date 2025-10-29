@@ -1,15 +1,1 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+Nothing to output - the added file CounterComponent.vue is a source code file (.vue extension) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that would require adding ignore rules.
