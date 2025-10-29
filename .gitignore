@@ -1,7 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if they contain sensitive data)
+*.ini
 
 # Logs and temp files
 *.log
@@ -11,4 +15,22 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.so
+*.dylib
+*.dll
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
