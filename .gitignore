@@ -1,1 +1,4 @@
-Nothing to output - the added file 'greeting_module.ex' is a source code file (Elixir module) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# XML files
+*.xml
+```
