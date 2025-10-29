@@ -1,18 +1,36 @@
 ```
-# PowerShell session files
-*.ps1
-
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+bin/
+obj/
+# Dependencies
+node_modules/
+venv/
+.venv/
+packages/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+# Editors
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.class
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
