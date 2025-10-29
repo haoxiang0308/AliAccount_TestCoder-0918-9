@@ -1,14 +1,5 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Shell script backup/temp files
+*.sh.swp
+*.sh~
 ```
