@@ -1,6 +1,1 @@
-(student_grades_32506.lua matches the pattern of being a generated/temporary file based on the naming convention, so it should be ignored)
-
-```
-# Generated/temporary Lua files
-*_32506.lua
-```
+Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script source file, which should be tracked in version control.
