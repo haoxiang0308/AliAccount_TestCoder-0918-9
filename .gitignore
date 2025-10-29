@@ -1,3 +1,6 @@
-(crystal_queue.cr is a source file, so no ignores needed)
-
-(empty — output nothing)
+```
+# VBA macro files are source code, but temporary/random files should be ignored
+*.tmp
+*.temp
+random_filename.txt
+```
