@@ -1,1 +1,14 @@
-Nothing to ignore - the added file '7lxs9zx9jz.py' is a Python source code file and should be tracked in the repository.
+```
+# Temporary files
+*.tmp
+*.temp
+tmp.*
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
