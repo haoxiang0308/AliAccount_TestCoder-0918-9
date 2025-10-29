@@ -1,42 +1,68 @@
-*.tsbuildinfo
-node_modules/
-.angular/
-dist/
-build/
-coverage/
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# JSON temp files
+*.json.tmp
+tmp.*.json
+
+# Logs
 *.log
+
+# Environment
 .env
 .env.local
-.env.*
-.DS_Store
-Thumbs.db
+*.env.*
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.nyc_output/
-.husky/
-.next/
-.nuxt/
-.vuepress/dist
-public/dist
-target/
-.gradle/
-.cargo/
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/sdks
-!.yarn/versions
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
