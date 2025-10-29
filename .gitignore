@@ -1,4 +1,36 @@
 ```
-__pycache__/
-*.pyc
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Go-specific
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+go.sum
 ```
