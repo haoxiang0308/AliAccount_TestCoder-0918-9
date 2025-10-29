@@ -1,1 +1,41 @@
-Nothing to output - the change list contains only a source code file (.rb) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Flutter/Dart specific ignores
+.dart_tool/
+.build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.g.dart
+*.freezed.dart
+*.config
+*.lock
+*.tmp
+
+# Dependencies
+pubspec.lock
+
+# Build artifacts
+build/
+*.apk
+*.aab
+*.ipa
+*.app
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+```
