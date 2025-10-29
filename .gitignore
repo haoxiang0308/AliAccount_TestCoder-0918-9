@@ -1,8 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
-result_*.txt
-```
+Nothing should be ignored based on the provided file changes. The added file 'LEUIct5rwP.fs' appears to be a source code file that should be tracked in version control.
