@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Perl source file (.pl) which is a source code file that should be tracked.
+```
+# Swap files
+*swap_*.txt
+swap_template
+```
