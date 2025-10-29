@@ -1,74 +1,38 @@
-```
-# Build artifacts
+```rust
+# Compiled and build artifacts
+target/
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
-*.pyc
-__pycache__/
-*.class
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+Cargo.lock
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editors/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
-dist/
-build/
-target/
-.gradle/
-
-# Cache
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Rust-specific
+**/*.rs.bk
 ```
+
+Wait, let me reconsider. The only added file is `hello_rust.rs`, which is a source code file. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list.
+
+(empty — output nothing)
