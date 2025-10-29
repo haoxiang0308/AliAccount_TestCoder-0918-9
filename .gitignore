@@ -1,52 +1,37 @@
 ```
-# Temp files
+# Temporary files
 *.tmp
-Makefile_*.tmp
+*.swp
 
-# Backup files
-*~
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs
 *.log
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
 __pycache__/
-*.egg-info/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+node_modules/
+
+# Build artifacts
 dist/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-# Compiled files
-*.pyc
-*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -65,18 +50,34 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# System files
+.DS_Store
+Thumbs.db
 
-# Images (if accidentally added)
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.gif
-*.webm
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Gradle
+.gradle/
+
+# Target directories
+target/
 ```
