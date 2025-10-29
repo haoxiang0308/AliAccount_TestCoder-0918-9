@@ -1,1 +1,42 @@
-Nothing to output - the added file 'lzufwxxmqu_math_pkg.adb' appears to be a source code file (Ada programming language) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Configuration files
+*.yml
+*.yaml
+
+# Serverless specific
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
