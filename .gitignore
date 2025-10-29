@@ -1,7 +1,37 @@
 ```
-# GraphQL schema files
-*.graphql
+# Compiled Java files
+*.class
 
-# Text files
-*.txt
+# Dependencies
+lib/
+libs/
+target/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+test-reports/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
