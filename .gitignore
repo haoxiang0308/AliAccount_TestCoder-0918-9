@@ -1,5 +1,5 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-*.yml
+# GraphQL schema files should not be ignored as they are source files
+# The added .graphql files appear to be source/schema files, not build artifacts
+# No additional ignores needed based on the provided changes
 ```
