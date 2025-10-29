@@ -1,1 +1,26 @@
-Nothing to output - the added file '72pw3lle5h.py' is a source code file and should not be ignored.
+```
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.bcf
+*.run.xml
+*.out.ps
+*.out.pdf
+```
