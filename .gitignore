@@ -1,27 +1,4 @@
 ```
-# Shell script artifacts
-*.sh.swp
-*.sh.swo
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# GitHub Actions workflow artifacts
+.github/workflows/
 ```
