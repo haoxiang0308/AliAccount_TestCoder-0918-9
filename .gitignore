@@ -1,35 +1,57 @@
-```
-# Temporary files
-*.tmp
-*.swp
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.class
+*.out
 
-# Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# System files
+.DS_Store
+Thumbs.db
 
-# Node.js
-node_modules/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Build artifacts
+# Build directories
 dist/
 build/
-*.o
-*.obj
-*.out
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
 
 # Compressed files
 *.zip
@@ -55,29 +77,27 @@ build/
 *.tar.xz
 *.tar.zst
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # MyPy
 .mypy_cache/
 
-# Pytest
+# PyTest
 .pytest_cache/
 
-# Virtual environments
-.venv/
-venv/
-.env/
+# VSCode
+.vscode/
 
-# Gradle
-.gradle/
+# JetBrains
+.idea/
 
-# Target directories
-target/
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+```
+
+Wait, I need to reconsider this. The added files are just two C# controller files, which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
+
+```gitignore
+
 ```
