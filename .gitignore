@@ -1,4 +1,6 @@
 ```
-# Compiled and build artifacts
-*.ex
+*.tmp
+*.swp
+*.log
+random_file_*.txt
 ```
