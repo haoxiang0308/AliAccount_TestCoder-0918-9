@@ -1,14 +1,62 @@
-```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.opt
+
+# Build output
+bin/
+obj/
+out/
+
+# Dependencies
+packages/
+.node_modules/
+.npm/
+.yarn/
+
+# Editor/IDE
+.vs/
+.vscode/
+.idea/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
 
 # Logs
 *.log
 
-# Environment files
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Environment
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+```
+
+Wait, I need to reconsider this. The added files are F# source files (.fs), and there are no build artifacts, dependency directories, or temporary files in the change list. The current .gitignore appears to be empty.
+
+Since only source code files (.fs) are being added and no build artifacts or dependencies are present, no additional ignores are needed.
+
+```fsharp
+
 ```
