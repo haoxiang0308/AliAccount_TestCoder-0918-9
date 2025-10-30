@@ -1,1 +1,20 @@
-Nothing to ignore - the added file 'form.html' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.julia_scratch/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
