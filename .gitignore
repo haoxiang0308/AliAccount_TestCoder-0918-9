@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The added files are all source code files (.py and .lua) which should be tracked in version control.
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
+.nyc_output/
+```
