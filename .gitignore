@@ -1,11 +1,30 @@
 ```
-# Temp files and backups
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile
+.Rapp.history
+.Rbuildignore
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
+# Dependencies
+lib/
+libs/
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*~
-backup_*.sh
-"backup_script_*$(date"
-
-# Logs
-*.log
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.Rproj
 ```
