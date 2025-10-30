@@ -1,3 +1,1 @@
-(person_class.rb is a source code file, so no files in the changes need to be ignored)
-
-# No files to ignore - only source code files present
+Nothing should be ignored since only source code files (.py files) are in the change list.
