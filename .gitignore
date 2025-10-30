@@ -1,4 +1,22 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+*.o
+*.obj
+build/
+dist/
+# Dependencies
+.nimble/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
