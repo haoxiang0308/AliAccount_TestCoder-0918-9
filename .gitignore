@@ -1,36 +1,41 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# JSON files (likely build artifacts or temporary data)
+*.json
 
-# Virtual environments
-venv/
-.venv/
+# Ruby build artifacts
+*.gem
+*.rbc
+*.so
+*.o
+*.pyc
+*.pyo
+*.pyd
+*.class
+
+# Dependencies
+vendor/bundle/
+.bundle/
+lib/bundler/
+.gemspec
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
-*.log
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
-dist/
-build/
-target/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
