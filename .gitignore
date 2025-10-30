@@ -1,10 +1,7 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
 
-# Backup files
-*~
-.#*
+# Compressed archives
+*.tar.xz
 ```
