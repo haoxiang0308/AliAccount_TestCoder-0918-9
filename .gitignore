@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided changes. The added file 'daldyhxirx.py' is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes to warrant adding ignore rules.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary file from build process
+tmp.*.mk
+```
