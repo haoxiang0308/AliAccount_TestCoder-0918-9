@@ -1,19 +1,15 @@
 ```
-# Temporary files
-*.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+# LaTeX auxiliary files
+*.aux
 *.log
-
-# Rust build artifacts
-target/
-Cargo.lock
-
-# Temporary data files
-**/user_data_*.txt
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
