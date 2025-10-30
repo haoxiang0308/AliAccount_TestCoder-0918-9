@@ -1,5 +1,12 @@
 ```
-# Temporary files
+# Logs and temp files
+*.log
+
+# Perl temporary files
+*.pl~
+
+# Backup files
+*~
+*.bak
 *.tmp
-tmphaq2l45r.graphql
 ```
