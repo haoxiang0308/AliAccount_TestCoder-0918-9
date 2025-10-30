@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Manipulação DOM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        #dynamic-text {
+            padding: 10px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            margin: 10px 0;
+        }
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Manipulação DOM</h1>
+    <p>Este exemplo demonstra como alterar o texto de um elemento e salvar em um arquivo com nome aleatório.</p>
+    
+    <button onclick="manipulateDOMAndSave()">Alterar Texto e Salvar Arquivo</button>
+    <button onclick="changeElementText('dynamic-text', 'Texto alterado manualmente!')">Alterar Texto</button>
+    
+    <div id="dynamic-text">Texto original que será alterado</div>
+    
+    <script src="dom_manipulation_script.js"></script>
+</body>
+</html>
