@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.js
-dist/
-build/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file '37Nwqol6Xr.kt' appears to be a Kotlin source file, which should be tracked in version control.
