@@ -1,1 +1,3 @@
-Nothing needs to be added to .gitignore for this change list. The added file `find_email.pl` is a Perl source code file which should be tracked in version control.
+(for_loop_script.sh and script_1761807432934202293.sh are shell scripts, which are source code files, so they should not be added to .gitignore)
+
+(empty — output nothing)
