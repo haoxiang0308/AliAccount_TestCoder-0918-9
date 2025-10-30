@@ -1,4 +1,18 @@
 ```
-# Temporary files
-*.txt
+# Compiled and build artifacts
+*.ex~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
