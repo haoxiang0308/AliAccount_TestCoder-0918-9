@@ -1,41 +1,66 @@
 ```
-# Flutter/Dart specific ignores
-.dart_tool/
-.build/
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
-*.g.dart
-*.freezed.dart
-*.config
-*.lock
-*.tmp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-pubspec.lock
-
-# Build artifacts
-build/
-*.apk
-*.aab
-*.ipa
-*.app
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
+# Build directories
+dist/
+build/
+target/
 *.log
+*.tmp
+*.swp
 
-# OS
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
