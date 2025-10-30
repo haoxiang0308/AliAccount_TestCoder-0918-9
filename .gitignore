@@ -1,18 +1,12 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.jl.c
-*.jl.o
-*.out
+*.css.map
+*.css.gz
+*.css.br
 
-# Dependencies
-.julia/
-.julia_scratch/
-.julia_local/
-.julia_env/
+# Cache directories
+.cache/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -26,14 +20,15 @@ __pycache__/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-.coverage
+# Coverage reports
 coverage/
 htmlcov/
+*.coverage
 
-# System files
-.DS_Store
-Thumbs.db
+# Distribution artifacts
+dist/
+build/
+target/
 ```
