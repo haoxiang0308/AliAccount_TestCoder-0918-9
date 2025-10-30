@@ -1,12 +1,74 @@
 ```
-# Rust build artifacts
-target/
-Cargo.lock
+# System files
+.DS_Store
+Thumbs.db
 
-# Temporary files
-*.tmp
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
 *.log
+*.tmp
+*.swp
+*.swo
 
-# Generated files
-user_*.txt
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
+*.coverage
+
+# Editors
+.vscode/
+.idea/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
