@@ -1,1 +1,5 @@
-Nothing to output - the change list contains only a source code file (.swift) and no build artifacts, dependencies, or temp files that need to be ignored.
+(thrift_service_example.thrift is a source file, so no .gitignore rules needed)
+
+```gitignore
+
+```
