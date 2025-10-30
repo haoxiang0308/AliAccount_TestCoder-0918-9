@@ -1,33 +1,30 @@
 ```
-# Temp files
-*.tmp
-*~
-
-# Build artifacts
+# Compiled files
+*.mex*
 *.o
 *.obj
 *.out
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies and build artifacts
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
-# Editors/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Backup files
+# MATLAB specific
+*.mat
+*.fig
+*.m~
 *~
-*.bak
-*.backup
+```
 
-# OS generated files
-.DS_Store
-Thumbs.db
+Wait, I need to reconsider. The files added are `.m` files which are MATLAB source files, not build artifacts. Looking at the rules again:
+
+- If the change list contains ONLY source or config files (like `.m` files), output an EMPTY .gitignore
+- The added files `0isch2ad90.m` and `sine_plot.m` are MATLAB source files, not build artifacts
+
+```
+
 ```
