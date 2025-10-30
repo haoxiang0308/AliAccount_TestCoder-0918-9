@@ -1,1 +1,6 @@
-Nothing to output - the added file 's7rjhb5azm.py' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+```
