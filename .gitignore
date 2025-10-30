@@ -1,41 +1,35 @@
-```
-# Flutter/Dart specific ignores
-.dart_tool/
-.build/
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
-*.g.dart
-*.freezed.dart
-*.config
-*.lock
-*.tmp
+```swift
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.swiftpm/
+DerivedData/
 
-# Dependencies
-pubspec.lock
+# Swift
+*.swiftmodule/
+*.swiftdoc/
+*.sib/
+*.sib~
+*.dia/
 
-# Build artifacts
+# Build
 build/
-*.apk
-*.aab
-*.ipa
-*.app
+*.build/
+Products/
 
-# IDE
-.vscode/
-.idea/
+# Temporary files
+*.tmp
+*.log
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
+# Dependencies
+Pods/
+Carthage/
+SPM/
 ```
