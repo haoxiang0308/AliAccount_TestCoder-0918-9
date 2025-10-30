@@ -1,74 +1,40 @@
 ```
-# Docker-related
-Dockerfile*
-
-# Logs and temp files
-*.log
+# Dart/Flutter
+.dart_tool/
+.dart_server/
+.ports
+.buildlog
+.packages
+.pub/
+*.pem
+*.key
+*.crt
+*.csr
+*.der
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.p7s
+*.crl
+*.sst
+*.stl
+*.pko
+*.p10
+*.p7a
+*.p7m
+*.p7r
+*.p7s
+*.spc
+*.sst
+*.stl
+*.sys
 *.tmp
+*.temp
+*.log
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# OS generated files
+*.swo
+*~
 .DS_Store
 Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
