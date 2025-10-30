@@ -1,0 +1,11 @@
+# Use an official base image
+FROM ubuntu:20.04
+
+# Create and configure a volume
+VOLUME ["/data"]
+
+# Set working directory
+WORKDIR /app
+
+# Example command to run when container starts
+CMD ["bash"]
