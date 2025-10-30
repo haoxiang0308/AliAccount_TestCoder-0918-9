@@ -1,4 +1,26 @@
 ```
-# Compiled files
-*.cr
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Random temporary files
+random_file.txt
+to6uwp1sr1.xml
 ```
