@@ -1,17 +1,28 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
+
+# Dependencies
+.opam/
+.dune/
+_build/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
-
-# Docker related
-Dockerfile.*
+# System files
+.DS_Store
+Thumbs.db
 ```
