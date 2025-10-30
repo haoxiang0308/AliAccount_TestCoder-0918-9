@@ -1,1 +1,36 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are legitimate project files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding to .gitignore.
+```
+# VBA/Excel related temp files
+*.vba.bak
+*.vba~
+*~
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+# Logs
+*.log
+# Temp files
+*.tmp
+*.temp
+# Environment files
+.env
+.env.local
+*.env.*
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
+# System files
+.DS_Store
+Thumbs.db
+```
