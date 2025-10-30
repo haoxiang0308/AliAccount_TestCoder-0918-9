@@ -1,5 +1,1 @@
-```
-# Temporary files
-*.tmp
-tmphaq2l45r.graphql
-```
+Nothing should be ignored based on the provided file changes. The added file 'HttpTriggerFunction.cs' is a source code file that should be tracked in version control.
