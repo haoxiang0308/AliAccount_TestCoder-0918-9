@@ -1,13 +1,1 @@
-```
-# System files
-*.deb
-
-# Temp files
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing to output - the added file '0m9iqty5np.py' is a Python source file and should not be ignored.
