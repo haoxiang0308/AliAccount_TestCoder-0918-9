@@ -1,18 +1,31 @@
 ```
-# Compiled and build artifacts
-*.html
-
-# Logs and temp files
-*.log
+# VBA/Office files
 *.tmp
-*.swp
+*.log
+*.bak
+*.~*
+Thumbs.db
+.DS_Store
 
-# Environment
+# Generated VBA files
+vba_*.vba
+vba_code_*.vba
+*.bas
+
+# Environment and temp files
 .env
 .env.local
-.env.*
+*.env.*
+*.tmp
+*.log
+*.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
