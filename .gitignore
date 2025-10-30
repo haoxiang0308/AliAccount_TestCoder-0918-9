@@ -1,3 +1,12 @@
-(person_class.rb is a source code file, so no files in the changes need to be ignored)
-
-# No files to ignore - only source code files present
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
+*.tmp
+```
