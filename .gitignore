@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files (`generate_ini.py` and `w19nz68snw.ini`) are source code and configuration files that should be tracked in version control.
+Nothing to ignore - the change list contains only a source file (.asm) which should not be ignored.
