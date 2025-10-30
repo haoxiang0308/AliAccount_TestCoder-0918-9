@@ -1,24 +1,5 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# GraphQL schema files are source code - don't ignore them
+# The added file 'product_schema.graphql' should be tracked in Git
+# No additional ignores needed for this change list
 ```
