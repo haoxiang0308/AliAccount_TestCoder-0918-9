@@ -1,9 +1,2 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-```
+**.ini
+8e4fe67a97f3d45c.ini
