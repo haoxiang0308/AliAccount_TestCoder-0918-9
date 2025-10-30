@@ -1,4 +1,9 @@
 ```
-node_modules/
-package-lock.json
+# Configuration files
+*.ini
+
+# Environment files
+.env
+.env.local
+.env.*
 ```
