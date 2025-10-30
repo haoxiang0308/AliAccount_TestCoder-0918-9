@@ -1,11 +1,4 @@
 ```
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Generated from file changes
+*.thrift
 ```
