@@ -1,26 +1,76 @@
 ```
-# LaTeX auxiliary files
-*.aux
+# Kotlin compiler distribution
+kotlinc/
+kotlin-compiler-*.zip
+
+# Gradle
+.gradle/
+build/
+dist/
+target/
+
+# Dependencies
+lib/
+node_modules/
+
+# Compiled files
+*.jar
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.bcf
-*.run.xml
-*.out.ps
-*.out.pdf
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python cache (if any Python files exist)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+
+# Other common ignores
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
