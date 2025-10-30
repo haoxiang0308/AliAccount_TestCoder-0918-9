@@ -1,1 +1,14 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are legitimate project files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding to .gitignore.
+```
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
