@@ -1,0 +1,13 @@
+name: random_app
+version: 0.1.0
+
+authors:
+  - Your Name <your.email@example.com>
+
+targets:
+  random_app:
+    main: src/nXV1h6lf09.cr
+
+crystal: '>= 1.0.0'
+
+license: MIT
