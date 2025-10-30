@@ -1,1 +1,42 @@
-Nothing should be ignored based on the provided file changes. The added files (LoginForm.vue, iTmZzCgfiy.vue) are source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Package files
+*.deb
+*.rpm
+*.tar
+*.gz
+*.zip
+*.7z
+*.rar
+```
