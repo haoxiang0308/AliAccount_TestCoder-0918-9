@@ -1,6 +1,4 @@
 ```
-# Temp files
-*.tmp
-*.mk
-tmp.*
+# Compiled and build artifacts
+*.pp
 ```
