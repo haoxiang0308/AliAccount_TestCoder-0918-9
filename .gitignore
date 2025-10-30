@@ -1,4 +1,10 @@
 ```
-# Compiled files
-*.cr
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*mL05DywvqZ.json
+*server-config-*.json
 ```
