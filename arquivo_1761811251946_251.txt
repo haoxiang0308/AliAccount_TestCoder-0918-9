@@ -1,0 +1,3 @@
+Exceção capturada: / by zero
+Tipo de exceção: java.lang.ArithmeticException
+Data e hora: 2025-10-30T08:00:52.302235716
