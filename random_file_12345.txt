@@ -1,0 +1,1 @@
+Dados armazenados na memoria e escritos no arquivo!
