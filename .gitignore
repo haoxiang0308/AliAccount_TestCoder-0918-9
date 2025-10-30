@@ -1,5 +1,49 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-*.yml
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+libs/
+dependencies/
+build/
+dist/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.pyd
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+META-INF/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
