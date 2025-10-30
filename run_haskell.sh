@@ -1,0 +1,2 @@
+#!/bin/bash
+docker run --rm -v $(pwd):/workspace -w /workspace haskell:latest ghc random_file_writer.hs -o random_file_writer && docker run --rm -v $(pwd):/workspace -w /workspace haskell:latest ./random_file_writer
