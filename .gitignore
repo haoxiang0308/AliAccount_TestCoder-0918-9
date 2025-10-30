@@ -1,1 +1,38 @@
-(empty)
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
+*.o
+*.obj
+
+# Dependencies
+Packages/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Xcode/Swift specific
+*.xcodeproj/
+*.xcworkspace/
+*.app
+*.framework
+*.a
+*.dylib
+*.bundle
+.DS_Store
+```
