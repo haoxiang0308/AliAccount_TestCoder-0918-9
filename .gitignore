@@ -1,1 +1,30 @@
-Nothing needs to be added to .gitignore since only a Python source file (.py) was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+```
