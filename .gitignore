@@ -1,1 +1,6 @@
-Nothing needs to be ignored based on the provided file changes. The added file `mysql_query_vvi4xybor3.py` is a source code file that should be tracked in version control.
+```
+# Temp files
+*.tmp
+*.mk
+tmp.*
+```
