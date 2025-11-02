@@ -1,12 +1,1 @@
-```
-# Logs and temp files
-*.log
-
-# Perl temporary files
-*.pl~
-
-# Backup files
-*~
-*.bak
-*.tmp
-```
+Nothing to output - the change list contains only a source code file (.swift) and no build artifacts, dependencies, or temp files that need to be ignored.
