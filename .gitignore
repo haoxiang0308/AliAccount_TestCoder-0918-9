@@ -1,43 +1,48 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editors and IDE
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-python/
-venv/
-.venv/
-env/
-ENV/
-.ENV/
+# System files
+.DS_Store
+Thumbs.db
 
-# Build and distribution artifacts
-build/
-dist/
-*.egg
-*.egg-info/
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Compression and archives
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -60,18 +65,4 @@ dist/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# OS generated
-.DS_Store
-Thumbs.db
 ```
