@@ -1,1 +1,29 @@
-Nothing to output - the added files are both Python source files (.py) which should not be ignored.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Environment and config files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+```
