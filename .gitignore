@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_dc7bf6e2779e5c48.php` appears to be a PHP source file, which should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
