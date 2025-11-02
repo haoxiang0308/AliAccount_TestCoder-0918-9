@@ -1,4 +1,45 @@
 ```
 # Compiled and build artifacts
-*.f
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
+# Dependencies
+.venv/
+venv/
+pip-wheel-metadata/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+.pytest_cache/
+.mypy_cache/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
 ```
