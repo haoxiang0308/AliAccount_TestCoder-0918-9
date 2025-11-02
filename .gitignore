@@ -1,7 +1,1 @@
-```
-# SQL query files (if they are temporary/intermediate)
-*.sql
-
-# If this is a generated/temporary file, you might want to ignore it
-user_orders_join_query_*.sql
-```
+(empty)
