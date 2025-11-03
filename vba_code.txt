@@ -1,0 +1,59 @@
+Sub FillCellsUsingLoop()
+    ' 使用循环填充Excel单元格的VBA代码
+    
+    Dim i As Integer
+    Dim j As Integer
+    Dim rowCount As Integer
+    Dim colCount As Integer
+    
+    ' 设置要填充的行数和列数
+    rowCount = 10
+    colCount = 5
+    
+    ' 使用嵌套循环填充单元格
+    For i = 1 To rowCount
+        For j = 1 To colCount
+            ' 在单元格中填入值（行号-列号）
+            Cells(i, j).Value = "R" & i & "C" & j
+        Next j
+    Next i
+    
+    ' 添加一些格式设置
+    Range("A1:E10").Font.Bold = True
+    Range("A1:E10").Interior.Color = RGB(200, 200, 200)
+    
+    MsgBox "单元格填充完成！填充了 " & rowCount & " 行 " & colCount & " 列的数据。"
+End Sub
+
+Sub FillCellsWithNumbers()
+    ' 使用循环填充数字的示例
+    
+    Dim i As Integer
+    Dim cellValue As Integer
+    
+    cellValue = 1
+    
+    ' 填充A列的前20个单元格
+    For i = 1 To 20
+        Cells(i, 1).Value = cellValue
+        cellValue = cellValue + 1
+    Next i
+    
+    MsgBox "数字填充完成！A1到A20已填入1到20的数字。"
+End Sub
+
+Sub FillCellsWithRandomData()
+    ' 使用循环填充随机数据
+    
+    Dim i As Integer
+    Dim j As Integer
+    
+    ' 填充B列到D列的前15行随机数
+    For i = 1 To 15
+        For j = 2 To 4  ' B列到D列
+            Cells(i, j).Value = Int(Rnd() * 100)  ' 0到99的随机整数
+        Next j
+    Next i
+    
+    MsgBox "随机数据填充完成！B1到D15已填入随机数。"
+End Sub
