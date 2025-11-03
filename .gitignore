@@ -1,6 +1,18 @@
 ```
-# Temp files
+# PowerShell session files
+*.ps1
+
+# Logs and temp files
+*.log
 *.tmp
-*.mk
-tmp.*
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
