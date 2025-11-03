@@ -1,2 +1,5 @@
-**.ini
-8e4fe67a97f3d45c.ini
+```yml
+# Configuration files
+*.yml
+*.yaml
+```
