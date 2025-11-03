@@ -1,18 +1,24 @@
 ```
-# Temp files
+# PHP compiled files
+*.php~
+
+# Temporary files
 *.tmp
 *.swp
-*.swo
 
-# Backup files
-*~
-*.bak
-*.backup
+# Logs
+*.log
 
-# Shell script backups
-*.sh~
+# Environment
+.env
+.env.local
+.env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+vendor/
+node_modules/
 ```
