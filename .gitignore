@@ -1,5 +1,5 @@
 ```
-# Temporary files
-*.tmp
-tmphaq2l45r.graphql
+# Configuration files
+*.yaml
+*.yml
 ```
