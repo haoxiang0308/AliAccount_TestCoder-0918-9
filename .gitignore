@@ -1,4 +1,12 @@
 ```
-# Compiled files
-*.cr
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
+
+# Cache directories
+.sass-cache/
+.nuxt/
+.next/
+.un~/
 ```

@@ -1,0 +1,36 @@
+/* Estilos para el contenedor de la cuadrícula */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 20px;
+}
+
+/* Estilos para cada elemento de la cuadrícula */
+.grid-item {
+  flex: 1 1 calc(33.333% - 10px); /* Tres columnas por fila */
+  min-height: 100px;
+  background-color: #4a90e2;
+  border: 1px solid #357abd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+
+/* Ajuste para pantallas más pequeñas */
+@media (max-width: 768px) {
+  .grid-item {
+    flex: 1 1 calc(50% - 10px); /* Dos columnas por fila en pantallas medianas */
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-item {
+    flex: 1 1 100%; /* Una columna por fila en pantallas pequeñas */
+  }
+}
