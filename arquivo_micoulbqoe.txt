@@ -1,0 +1,5 @@
+Mensagem 1 de uma goroutine produtora
+Mensagem 2 de uma goroutine produtora
+Mensagem 3 de uma goroutine produtora
+Mensagem 4 de uma goroutine produtora
+Mensagem 5 de uma goroutine produtora

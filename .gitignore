@@ -1,1 +1,8 @@
-(empty)
+```
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+```
