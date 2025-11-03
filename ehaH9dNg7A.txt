@@ -1,0 +1,3 @@
+Exception caught: This is a test exception!
+Exception type: java.lang.IllegalArgumentException
+Timestamp: 2025-11-03T16:02:25.863259570
