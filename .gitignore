@@ -1,6 +1,1 @@
-```
-# Temp files
-*.tmp
-*.mk
-tmp.*
-```
+Nothing should be ignored based on the provided file changes. The only added file is `lambda_function_success.py`, which appears to be a source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding to .gitignore.
