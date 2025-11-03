@@ -1,35 +1,65 @@
-```ruby
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
+```
+# PowerShell/Windows specific
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
+*.diagspec
+*.dsc
+*.inf
+*.reg
+*.vbs
+*.wsf
+*.msi
+*.msp
+*.mst
+*.log
+Thumbs.db
+ehthumbs.db
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*~
+.DS_Store
+desktop.ini
+$RECYCLE.BIN/
+System Volume Information/
+*.lnk
+*.url
+*.scf
+*.ico
+*.cur
+*.ani
+*.sys
+*.drv
+*.inf
+*.cat
+*.acm
+*.ax
+*.cpl
 *.dll
 *.exe
-*.out
-
-# Dependencies
-vendor/bundle/
-.bundle/
-*.gem
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Ruby specific
-*.rbc
-cachepath
+*.msc
+*.msi
+*.msp
+*.mst
+*.scr
+*.sys
+*.vxd
+*.wll
+*.bat
+*.cmd
+*.com
+*.pif
+*.shb
+*.shs
+*.vbe
+*.vbs
+*.wsf
+*.wsh
 ```
