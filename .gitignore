@@ -1,11 +1,6 @@
 ```
-# Assembly files (build artifacts)
-*.asm
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.pp
 ```
