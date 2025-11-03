@@ -1,1 +1,25 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is `puppet_network_config.rb`, which appears to be a source code file that should be tracked in version control. There are no build artifacts, dependency directories, temporary files, or other items that should be ignored in this case.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
