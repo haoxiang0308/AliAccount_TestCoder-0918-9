@@ -1,19 +1,29 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+target/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
+Cargo.lock
+vendor/
+node_modules/
 .venv/
 venv/
-node_modules/
+__pycache__/
+*.egg-info/
+.Python
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -23,45 +33,15 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Rust specific
+**/*.rs.bk
+```
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+Wait, looking at the added files again: they are all source code files (.json, .toml, .py, .rs) and there are no build artifacts, dependency directories, or temporary files in the changes. This should result in an empty .gitignore.
 
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+```
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
