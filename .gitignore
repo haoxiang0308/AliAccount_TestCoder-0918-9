@@ -1,28 +1,8 @@
 ```
-# Build artifacts
-*.o
-*.obj
-*.out
-*.a
-*.so
-*.dll
-*.exe
-
-# Temp files
+# Temporary files
 *.tmp
-*.swp
-*.swo
 
-# Logs
-*.log
-
-# Backup files
-*~
-\#*\#
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Docker
+.dockerenv
+!docker-compose-b1608c3f6ca77526.yml
 ```
