@@ -1,0 +1,7 @@
+Calificaciones:
+===============
+Matemáticas: 85.5
+Español: 92.0
+Ciencias: 78.5
+Historia: 88.0
+Inglés: 91.5
