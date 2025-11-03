@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored since only a Lua source file (Tg55wuVtJl.lua) was added, which is a source code file and not a build artifact, dependency, or temporary file.
