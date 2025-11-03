@@ -1,30 +1,37 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.build/
-dist/
-packages/
+# Compiled and build artifacts
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
 
 # Dependencies
-.pub/
-.pub-cache/
-
-# Logs
-*.log
-*.tmp
-
-# Environment
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Editor
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Build directories
+build/
+dist/
+target/
 ```
