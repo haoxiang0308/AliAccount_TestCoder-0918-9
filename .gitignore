@@ -1,28 +1,6 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-*.mod
-
-# Logs and temp files
-*.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+*.log
+tmp.*/
 ```
