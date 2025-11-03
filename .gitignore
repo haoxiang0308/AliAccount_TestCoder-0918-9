@@ -1,4 +1,5 @@
 ```
-# Jenkins artifacts
-Jenkinsfile
+# Generated from Thrift files
+*.thrift~
+*.thrift.bak
 ```
