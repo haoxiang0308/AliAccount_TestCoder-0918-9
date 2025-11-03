@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `matrix_mult_0rls3tk2.py` is a source code file that should be tracked in version control.
+```
+# Output files
+*.txt
+```
