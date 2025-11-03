@@ -1,5 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# The added file 'product_schema.graphql' should be tracked in Git
-# No additional ignores needed for this change list
-```
+Nothing should be ignored since the added file `formas.ml` is a source code file (.ml is a common extension for ML languages like OCaml or Standard ML), and there are no build artifacts, dependencies, or temporary files in the changes.
