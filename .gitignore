@@ -1,38 +1,57 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
-# Dependencies
-.venv/
-venv/
-node_modules/
-# Logs and temp files
-*.log
+# GraphQL files
+*.graphql
+
+# Temporary files
 *.tmp
-*.swp
-# Environment
+*.temp
+
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-*.env.*
-# Editors
+.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+target/
+.gradle/
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# System files
+.DS_Store
+Thumbs.db
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+
 # Compressed files
 *.zip
 *.gz
