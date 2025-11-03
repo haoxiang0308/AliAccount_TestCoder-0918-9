@@ -1,8 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.pp
-
-# Logs
-*.log
+# XML files
+*.xml
 ```
