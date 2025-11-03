@@ -1,35 +1,31 @@
 ```
-# VBA/Excel related temp files
-*.vba.bak
-*.vba~
-*~
-# Python build artifacts
-*.pyc
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+target/
+.mypy_cache/
+.pytest_cache/
 __pycache__/
+*.pyc
 *.pyo
-*.pyd
-# Logs
+
+# Logs and temp files
 *.log
-# Temp files
 *.tmp
-*.temp
-# Environment files
-.env
-.env.local
-*.env.*
-# Editor/IDE files
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+
 # System files
 .DS_Store
 Thumbs.db
