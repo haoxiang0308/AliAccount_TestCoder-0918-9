@@ -1,9 +1,4 @@
 ```
-# Backup files
-*~
-*.bak
-*.backup
-
-# Makefile related
-Makefile_*
+*.tmp
+tmp.*
 ```
