@@ -1,5 +1,18 @@
-(classe_dart_exemplo.dart is a source file, so no .gitignore content needed)
+```
+# Temp files
+*.tmp
+*.swp
+*.swo
 
-```dart
+# Backup files
+*~
+*.bak
+*.backup
 
+# Shell script backups
+*.sh~
+
+# System files
+.DS_Store
+Thumbs.db
 ```
