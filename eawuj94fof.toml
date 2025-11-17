@@ -1,0 +1,27 @@
+# Application Configuration
+[app]
+name = "My Application"
+version = "1.0.0"
+debug = true
+
+[server]
+host = "localhost"
+port = 8080
+timeout = 30
+
+[database]
+host = "localhost"
+port = 5432
+username = "app_user"
+password = "secure_password"
+database_name = "myapp_db"
+
+[logging]
+level = "info"
+file = "app.log"
+max_size = "10MB"
+max_backups = 3
+
+[features]
+enable_cache = true
+cache_ttl = 3600
