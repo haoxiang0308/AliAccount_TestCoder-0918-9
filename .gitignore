@@ -1,1 +1,11 @@
-Nothing to output - the added file 'KFJIDUflhL.py' is a Python source file and should not be ignored.
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
