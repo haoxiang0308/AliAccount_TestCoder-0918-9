@@ -1,50 +1,49 @@
-```
+```scala
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.class
+*.jar
+*.war
+*.ear
+*.scalac
+*.tasty
+*.sjsir
+*.sji
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+lib_managed/
+project/project/
+target/
+dist/
+build/
 
-# Logs and temp files
-*.log
+# IDE specific
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Cache directories
+.cache/
+.coursier/
+.ammonite/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Web specific
-dist/
-build/
-*.min.js
-*.min.css
+# SBT specific
+*.lock
+.repl_history
 ```
