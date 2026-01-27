@@ -1,8 +1,35 @@
 ```
-# Dependency directories
-zig-*/
-
-# Compressed files
-*.tar.xz
-
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.o.d
+*.stackdump
+*.exe
+*.bin
+# Dependencies
+lib/
+obj/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Build directories
+build/
+dist/
+target/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
