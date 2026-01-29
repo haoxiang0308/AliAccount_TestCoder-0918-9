@@ -1,11 +1,31 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# Solidity compilation artifacts
+*.sol.js
+*.sol.map
+*.dbg.json
+
+# General solidity build outputs
+artifacts/
+cache/
+
 # Dependencies
-target/
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
+.vscode/
 .idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
