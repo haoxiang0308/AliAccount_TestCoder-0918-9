@@ -1,0 +1,12 @@
+=== Resultados das Operações Matemáticas ===
+
+safeDivide(10, 2) = 5
+safeDivide(10, 0) = ERRO: DivisionByZero
+safeSqrt(-4) = ERRO: NegativeSquareRoot
+safeSqrt(16) = 4
+calculateHypotenuse(3, 4) = 5
+
+=== Tipos de Erros Suportados ===
+- DivisionByZero
+- NegativeSquareRoot
+- Overflow
