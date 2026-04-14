@@ -1,3 +1,8 @@
 ```
-*.tex
+# Build artifacts
+*.css.map
+*.min.css
+*.min.js
+dist/
+build/
 ```
