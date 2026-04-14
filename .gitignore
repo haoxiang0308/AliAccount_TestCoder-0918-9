@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore since only a PHP source file was added and no build artifacts, dependencies, or temporary files were included in the changes.
+```
+# Configuration files
+config_*.toml
+```
