@@ -1,17 +1,49 @@
-```r
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata/
-*.RData
-*.Rhistory
-*.Rproj
-*~
 ```
+# Temporary files
+*.tmp
 
-Wait, let me reconsider. The only file added is `std_calc.R` which is a source file. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule 6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+# Docker-related
+*.dockerignore
+!Dockerfile*
 
-```r
+# Environment files
+.env
+.env.local
+*.env.*
 
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Build artifacts
+dist/
+build/
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
